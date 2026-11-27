@@ -1,23 +1,38 @@
 # DarkSideRAT
 
-## Domains
+Defensive IOC intelligence for the DarkSideRAT family and the `darkside[.]cy` infrastructure cluster, from **project astra**. Static analysis only; samples are never executed and no binaries are hosted here.
 
-| Domain | Evidence | Notes |
-| --- | --- | --- |
-| `darkside.cy` | confirmed family infrastructure | Cloudflare-fronted, WHOIS privacy, flagged phishing (Gridinsoft 1/100, vendor blacklists); apex page shows a "Suspected phishing site" takedown notice |
-| `api.darkside.cy` | household guard rule | subdomain of the confirmed family apex |
-| `dhszo.darkside.cy` | inferred via public ANY.RUN sandbox report (phishing-ml tag) | family attribution comes from the sandbox report, not an abuse.ch IOC set |
+## At a glance
 
-Blocked at the household DNS guard since 2026-11-23.
+- **17 domains** tracked (see `domains.md`), 1 disputed exclusion; 12 resolving, 5 dead at DNS at compile time (2026-11-22/23).
+- **32 hashes** in the database (see `hashes.md`): 25 MalwareBazaar family samples, 3 URLhaus payload records, 1 low-confidence triage lead, the analysis sample, 1 disputed exclusion.
+- **URLhaus**: 26 DarkSideRAT-labelled payloads across 15 hosts; observation window **2025-09-08 → 2026-11-05**.
+- **MalwareBazaar**: 25 samples under the DarkSideRAT signature; abuse.ch publishes 0 domains / 0 IPs / 0 URLs in the family's IOC sets; ThreatFox had 0 IOCs under `win.darkside_rat` / `win.darksiderat` as of 2026-11-22.
+- **Delivery pattern**: a recurring `/Stb/Retev.php` dropper path shared across the cluster, plus a `/get_stub.php?id=` stage-2 gate recovered from a sample config.
 
-## Sample hashes
+## Files
 
-21 of the 25 DarkSideRAT samples listed on abuse.ch MalwareBazaar, pulled
-2026-11-22. Full set requires an abuse.ch API key. See `sha256-samples.txt`.
+- `domains.md` - the full domain registry with status, DNS, evidence and per-domain notes.
+- `hashes.md` - the full hash database with dates, tags, reporters and cross-cluster links.
+- `sample-analysis.md` - static analysis of a family build: XOR-recovered config, Triage sandbox verdicts, and the sandbox C2 gap.
+- `domains.txt` / `sha256-samples.txt` - plain-line IOC feeds (25 family sample hashes).
+
+## The C2 story
+
+`darkside[.]cy` started as a feed lead. URLhaus host evidence (first seen 2025-10-04, historical IP 91.92.243.218) and a MalwareBazaar sample whose tags name the domain made it a strong hypothesis; static analysis of a family build then recovered the literal C2 string `darkside[.]cy` compiled into its XOR-obfuscated config, making the apex **evidence-backed** rather than researcher-attributed. The apex, `api.` and `dhszo.` subdomains all sit on one shared Cloudflare pair (104.21.85.70, 172.67.203.29); Cloudflare edges are shared infrastructure and never host attribution.
+
+The apex is live, WHOIS-private, flagged phishing (Gridinsoft 1/100, vendor blacklists), and its page shows a "Suspected phishing site" takedown notice. The household DNS guard has blocked the family domains since 2026-11-23.
+
+## What the config tells us
+
+XOR-unwrapped config strings from the analyzed build: C2 over plaintext HTTP, DNS-over-HTTPS resolution via `dns.google/resolve` (with a direct-IP fallback, evading local DNS logging), the distinctive `GodzillaLOL` user-agent suffix, the `Global\PFNX_Side` host mutex, `//BUILDID` / `//OWNERID` builder markers, and dynamically resolved NT APIs including `NtManageHotPatch` (hotpatch-based injection, a Windows 11-era technique). Full table in `sample-analysis.md`.
 
 ## Gaps
 
-- abuse.ch shows 25 samples for the family but publishes 0 domains / 0 IPs /
-  0 URLs under its DarkSideRAT sets.
-- ThreatFox had 0 IOCs under `win.darkside_rat` and `win.darksiderat`
-  as of the 2026-11-22 pull.
+- The C2 handshake was never observed firing in any sandbox run (Triage behavioral + ANY.RUN); only benign Windows PKI CRL traffic was seen. The gate appears choosy about its host.
+- The operator, registration and true hosting behind the Cloudflare edges remain unattributed.
+- The `/Stb/Retev.php` cluster's payload-sharing graph is medium confidence: feed records support the URLs, not ownership.
+
+## Disclaimer
+
+Intelligence is provided as-is for defensive use. Attribution notes state their evidence level; where a link is inferred rather than confirmed, the note says so. Do not visit or resolve the listed infrastructure from a normal workstation.
