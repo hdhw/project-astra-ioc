@@ -1,0 +1,4 @@
+# DarkSideRAT tracked domains (one per line)
+darkside.cy
+api.darkside.cy
+dhszo.darkside.cy
