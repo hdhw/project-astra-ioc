@@ -1,31 +1,56 @@
 # Families
 
-Index of malware family dossiers under project astra. Two families carry
-first-party astra analysis (static sample work and live infrastructure reads
-from our own investigation); the rest are reference dossiers compiled from
-cited public sources, ready to absorb first-party samples as intake allows.
+Index of malware families tracked by **project astra**.
 
-| Family | Category | Status | Dossier |
-| --- | --- | --- | --- |
-| DarkSideRAT | RAT | first-party tracking | [DarkSideRAT/](DarkSideRAT/) |
-| RATon ("W Raton") | RAT / builder kit | first-party tracking | [RATon/](RATon/) |
-| XWorm | RAT | reference dossier | [XWorm/](XWorm/) |
-| AsyncRAT | RAT | reference dossier | [AsyncRAT/](AsyncRAT/) |
-| njRAT | RAT | reference dossier | [njRAT/](njRAT/) |
-| Remcos | RAT | reference dossier | [Remcos/](Remcos/) |
-| Lumma | infostealer | reference dossier | [Lumma/](Lumma/) |
-| RedLine | infostealer | reference dossier | [RedLine/](RedLine/) |
-| Vidar | infostealer | reference dossier | [Vidar/](Vidar/) |
-| LockBit | ransomware | reference dossier | [LockBit/](LockBit/) |
-| STOP/Djvu | ransomware | reference dossier | [STOP-Djvu/](STOP-Djvu/) |
+Two kinds of folder live here:
 
-"First-party tracking" means hashes, domains and config details recovered from
-samples we analyzed ourselves. "Reference dossier" means the page states only
-what cited public sources support, with dates; it grows IOC feeds when our own
-samples arrive.
+- **First-party dossiers** (DarkSideRAT, RATon): built from samples we
+  analyzed ourselves, first-party samples, hashes and configs from static
+  analysis, live C2 reads dated.
+- **Reference dossiers** (everything else): compiled from public sources
+  (Malpedia, abuse.ch, vendor reports), each fact cited to its source.
+  Trackers' live infra reads are dated snapshots; attribution notes state
+  the evidence level.
 
-Rules shared by every dossier:
+## Index
 
-- Static analysis only; samples are never executed.
-- No malware, no binaries, no working source, no buildable payloads.
-- Every dated claim names its source; live infrastructure reads are dated.
+### First-party
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| DarkSideRAT | RAT, first-party | [DarkSideRAT/](DarkSideRAT/) |
+| RATon | RAT, first-party | [RATon/](RATon/) |
+
+### Reference: RATs
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| AsyncRAT | Open-source C# RAT | [AsyncRAT/](AsyncRAT/) |
+| DarkComet | Classic commodity RAT, dev abandoned | [DarkComet/](DarkComet/) |
+| DcRat | Commodity .NET RAT, builder kit | [DcRat/](DcRat/) |
+| njRAT | Classic commodity .NET RAT | [njRAT/](njRAT/) |
+| QuasarRAT | Open-source C# RAT, MITRE S0262 | [QuasarRAT/](QuasarRAT/) |
+| RATon | RAT, first-party dossier above | (first-party) |
+| Remcos | Closed-source RAT sold as pro tool | [Remcos/](Remcos/) |
+| VenomRAT | Quasar-based commodity RAT | [VenomRAT/](VenomRAT/) |
+| XWorm | Modern commodity .NET RAT | [XWorm/](XWorm/) |
+
+### Reference: Stealers and grabbers
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| BlankGrabber | Open-source Python stealer, webhook exfil | [BlankGrabber/](BlankGrabber/) |
+| Lumma | MaaS stealer, taken down and back | [Lumma/](Lumma/) |
+| RedLine | MaaS stealer, taken down 2024 | [RedLine/](RedLine/) |
+| Rhadamanthys | C++ MaaS stealer, layered loader | [Rhadamanthys/](Rhadamanthys/) |
+| StealC | C++ MaaS stealer, disrupted June 2026 | [StealC/](StealC/) |
+| Vidar | MaaS stealer, resurgence under Vidar 2.0 | [Vidar/](Vidar/) |
+
+### Reference: Ransomware
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Chaos | Public builder, cracked by Truesec | [Chaos/](Chaos/) |
+| LockBit | Major RaaS operation | [LockBit/](LockBit/) |
+| Phobos | RDP-delivered Dharma-lineage ransomware | [Phobos/](Phobos/) |
+| STOP-Djvu | Wide-reach consumer ransomware | [STOP-Djvu/](STOP-Djvu/) |

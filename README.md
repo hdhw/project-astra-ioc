@@ -29,3 +29,7 @@ reference dossiers built from cited public sources.
 Intelligence is provided as-is for defensive use. Attribution notes state
 their evidence level; where a link is inferred rather than confirmed, the
 note says so.
+
+## Families (reference wave 2, 2026-11-28)
+
+RATs: QuasarRAT, VenomRAT, DcRat, DarkComet. Stealers/grabbers: BlankGrabber, StealC, Rhadamanthys. Ransomware: Chaos, Phobos.
