@@ -57,6 +57,7 @@ counts below are produced by `tools/validate.js`.
 | --- | --- | --- |
 | Adwind | Java RAT family, seven-plus rebrands | [Families/Adwind/](Families/Adwind/) |
 | AsyncRAT | Open-source C# RAT | [Families/AsyncRAT/](Families/AsyncRAT/) |
+| Belonard | Trojan that hijacked game-server lists and spread through proxies | [Belonard](Families/Belonard/README.md) |
 | DarkComet | Classic commodity RAT, dev abandoned | [Families/DarkComet/](Families/DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [Families/DcRat/](Families/DcRat/) |
 | FlawedAmmyy | TA505 RAT built from leaked Ammyy Admin source code | [FlawedAmmyy](Families/FlawedAmmyy/README.md) |
@@ -109,6 +110,18 @@ counts below are produced by `tools/validate.js`.
 | SocGholish | JavaScript loader posing as fake browser updates; initial access broker (TA569) | [SocGholish](Families/SocGholish/README.md) |
 | SquirrelWaffle | Malspam Office-document loader delivering QakBot and Cobalt Strike | [SquirrelWaffle](Families/SquirrelWaffle/README.md) |
 
+### Reference: File infectors and viruses
+
+| Family | Type | Dossier |
+|---|---|---|
+| Neshta | 2005 Belarusian file infector written in Delphi | [Neshta](Families/Neshta/README.md) |
+
+### Reference: Cryptominers and worms
+
+| Family | Type | Dossier |
+|---|---|---|
+| Kinsing | Go-written cryptomining worm targeting Linux and containers since 2020 | [Kinsing](Families/Kinsing/README.md) |
+
 ### Reference: Botnets
 
 | Family | Type | Dossier |
@@ -119,6 +132,7 @@ counts below are produced by `tools/validate.js`.
 | Mirai | Foundational IoT botnet, 2016 | [Families/Mirai/](Families/Mirai/) |
 | Mozi | Peer-to-peer IoT botnet over modified DHT; disabled by a signed kill switch in 2023 | [Mozi](Families/Mozi/README.md) |
 | Necurs | Rootkit-backed spam platform from 2012 | [Families/Necurs/](Families/Necurs/) |
+| Tofsee | Multi-tool botnet (Gheg): spam, credential theft, DDoS, mining | [Tofsee](Families/Tofsee/README.md) |
 
 ### Reference: Ransomware
 
@@ -128,6 +142,7 @@ counts below are produced by `tools/validate.js`.
 | ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [Families/ALPHV/](Families/ALPHV/) |
 | Chaos | Public builder, cracked by Truesec | [Families/Chaos/](Families/Chaos/) |
 | Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Families/Conti/](Families/Conti/) |
+| CryptoLocker | The 2013 template-setter, spread via the GameOver ZeuS botnet | [CryptoLocker](Families/CryptoLocker/README.md) |
 | DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](Families/DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line | [Families/Dharma/](Families/Dharma/) |
 | Egregor | Sekhmet-code ransomware that absorbed the Maze operation in 2020 | [Egregor](Families/Egregor/README.md) |
@@ -160,6 +175,7 @@ counts below are produced by `tools/validate.js`.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
+| Danabot | Banking trojan disrupted by the DOJ in May 2025; operators named | [Danabot](Families/Danabot/README.md) |
 | Dridex | Evil Corp banking botnet delivered through Word macros | [Dridex](Families/Dridex/README.md) |
 | Gozi | Gozi/ISFB/Ursnif banking dynasty, born from a 2010 source leak | [Gozi](Families/Gozi/README.md) |
 | IcedID | Banking trojan turned loader | [Families/IcedID/](Families/IcedID/) |
