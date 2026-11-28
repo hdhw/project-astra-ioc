@@ -80,3 +80,18 @@ index links and counts.
 | Family | Type | Dossier |
 | --- | --- | --- |
 | SpyNote | Android RAT, Accessibility-service abuse | [SpyNote/](SpyNote/) |
+### Reference: Banking malware
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Zeus | Landmark banking trojan, 2011 source leak | [Zeus/](Zeus/) |
+| TrickBot | Dyre-derived modular banking trojan | [TrickBot/](TrickBot/) |
+| QakBot | Banking trojan turned ransomware loader | [QakBot/](QakBot/) |
+| IcedID | Banking trojan turned loader | [IcedID/](IcedID/) |
+### Reference: Wipers
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| HermeticWiper | Ukraine 2022 driver-abuse wiper | [HermeticWiper/](HermeticWiper/) |
+| WhisperGate | Ukraine 2022 3-stage MBR wiper | [WhisperGate/](WhisperGate/) |
+
