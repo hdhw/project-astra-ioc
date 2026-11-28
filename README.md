@@ -65,6 +65,8 @@ counts below are produced by `tools/validate.js`.
 | VenomRAT | Quasar-based commodity RAT | [Families/VenomRAT/](Families/VenomRAT/) |
 | XWorm | Modern commodity .NET RAT | [Families/XWorm/](Families/XWorm/) |
 
+| WarzoneRAT | AutoIT-wrapped RAT/stealer, Ave Maria | [Families/WarzoneRAT/](Families/WarzoneRAT/) |
+
 ### Reference: Stealers, grabbers and keyloggers
 
 | Family | Type | Dossier |
@@ -77,6 +79,10 @@ counts below are produced by `tools/validate.js`.
 | Rhadamanthys | C++ MaaS stealer | [Families/Rhadamanthys/](Families/Rhadamanthys/) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [Families/StealC/](Families/StealC/) |
 | Vidar | MaaS stealer | [Families/Vidar/](Families/Vidar/) |
+
+| Raccoon | MaaS stealer, v1/v2 generations | [Families/Raccoon/](Families/Raccoon/) |
+| RisePro | PrivateLoader-delivered stealer | [Families/RisePro/](Families/RisePro/) |
+| AZORult | Credential/card stealer with loader role | [Families/AZORult/](Families/AZORult/) |
 
 ### Reference: Loaders and downloaders
 
@@ -137,4 +143,25 @@ rules and the validation step. Security notes: [SECURITY.md](SECURITY.md).
 
 ## Last updated
 
-2026-11-28
+2026-11-28 (batches 2-3: banking, wipers, espionage, 6 more stealers/RATs)
+### Reference: Banking malware
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Zeus | Landmark banking trojan, 2011 source leak | [Families/Zeus/](Families/Zeus/) |
+| TrickBot | Dyre-derived modular banking trojan | [Families/TrickBot/](Families/TrickBot/) |
+| QakBot | Banking trojan turned ransomware loader, MITRE S0650 | [Families/QakBot/](Families/QakBot/) |
+| IcedID | Banking trojan turned loader | [Families/IcedID/](Families/IcedID/) |
+### Reference: Wipers
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| HermeticWiper | Ukraine 2022 driver-abuse wiper | [Families/HermeticWiper/](Families/HermeticWiper/) |
+| WhisperGate | Ukraine 2022 3-stage MBR wiper | [Families/WhisperGate/](Families/WhisperGate/) |
+### Reference: Espionage and APT
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Gh0stRAT | Leaked-source RAT with espionage history | [Families/Gh0stRAT/](Families/Gh0stRAT/) |
+| PlugX | Shared espionage backdoor toolkit | [Families/PlugX/](Families/PlugX/) |
+
