@@ -55,6 +55,7 @@ index links and counts.
 | Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Kpot/README.md) |
 | Lumma | MaaS stealer, taken down and back | [Lumma/](Lumma/) |
 | Mars | Oski successor stealing browser data, crypto wallets and 2FA plugins | [Mars](Mars/README.md) |
+| MetaStealer | RedLine-derived MaaS stealer with a Go-built macOS line aimed at businesses | [MetaStealer](MetaStealer/README.md) |
 | Pony | Assembly-written 2011 password stealer decrypting credentials from 110+ applications | [Pony](Pony/README.md) |
 | Raccoon | MaaS stealer, v1/v2 generations | [Raccoon/](Raccoon/) |
 | RedLine | MaaS stealer, taken down 2024 | [RedLine/](RedLine/) |
@@ -68,19 +69,23 @@ index links and counts.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
-| SmokeLoader | Modular backdoor, legit-site C2 cover | [SmokeLoader/](SmokeLoader/) |
-| GuLoader | VB6/shellcode downloader, CloudEyE | [GuLoader/](GuLoader/) |
 | BumbleBee | ISO-delivered loader, Conti/TrickBot-linked | [BumbleBee/](BumbleBee/) |
+| DarkGate | Delphi loader with HVNC that runs tradecraft through AutoIt scripts | [DarkGate](DarkGate/README.md) |
+| GuLoader | VB6/shellcode downloader, CloudEyE | [GuLoader/](GuLoader/) |
+| SmokeLoader | Modular backdoor, legit-site C2 cover | [SmokeLoader/](SmokeLoader/) |
+| SmokeLoader | Download-and-execute backdoor from 2011 with its own module framework | [SmokeLoader](SmokeLoader/README.md) |
+| SocGholish | JavaScript loader posing as fake browser updates; initial access broker (TA569) | [SocGholish](SocGholish/README.md) |
 
 ### Reference: Botnets
 
 | Family | Type | Dossier |
 | --- | --- | --- |
-| Emotet | Banking trojan turned IaaS botnet/loader | [Emotet/](Emotet/) |
-| Necurs | Rootkit-backed spam platform from 2012 | [Necurs/](Necurs/) |
 | Andromeda | Gamarue, MaaS distribution platform | [Andromeda/](Andromeda/) |
+| Emotet | Banking trojan turned IaaS botnet/loader | [Emotet/](Emotet/) |
 | Gafgyt | Linux/IoT DDoS botnet, Bashlite | [Gafgyt/](Gafgyt/) |
 | Mirai | Foundational IoT botnet, 2016 | [Mirai/](Mirai/) |
+| Mozi | Peer-to-peer IoT botnet over modified DHT; disabled by a signed kill switch in 2023 | [Mozi](Mozi/README.md) |
+| Necurs | Rootkit-backed spam platform from 2012 | [Necurs/](Necurs/) |
 
 ### Reference: Ransomware
 
@@ -104,6 +109,7 @@ index links and counts.
 | --- | --- | --- |
 | Anatsa | Android banking trojan (aka TeaBot) dropped by decoy Google Play apps | [Anatsa](Anatsa/README.md) |
 | FluBot | Self-spreading Android banking malware spread by parcel smishing; infrastructure taken down 2022 | [FluBot](FluBot/README.md) |
+| Joker | Android subscription-fraud family constantly re-coded to slip past Play vetting | [Joker](Joker/README.md) |
 | SpyNote | Android RAT, Accessibility-service abuse | [SpyNote/](SpyNote/) |
 ### Reference: Banking malware
 

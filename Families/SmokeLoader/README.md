@@ -2,30 +2,40 @@
 
 # SmokeLoader
 
-> Generic modular backdoor whose capabilities depend on the modules packed
-> into each build, broadly associated with criminal activity. (Malpedia)
+> Download-and-execute backdoor from 2011 that grew its own module
+> framework and loves talking to microsoft.com it never needs. (Zscaler,
+> Malpedia)
 
 ## Overview
 
-- **Aliases:** SmokeLoader (Malpedia: win.smokeloader)
-- **Category:** Loader / backdoor
+- **Aliases:** SmokeLoader, Smoke (Malpedia: win.smokeloader)
+- **Category:** Loader / modular backdoor
 - **Platform:** Windows
+- **First known appearance:** First advertised on criminal forums in
+  2011 (Zscaler ThreatLabz)
 - **Tracking classification:** Reference dossier
 
 ## Technical profile
 
-Modular: each build carries a different module set, so capabilities differ
-per sample. Delivered in a variety of ways; no single delivery channel is
-documented across sources reviewed this pass.
+Originally a first-stage downloader that deploys second-stage malware,
+SmokeLoader evolved into a modular framework with its own information
+stealing functionality (Zscaler). Malpedia describes a generic backdoor
+whose capabilities depend on the modules included in a given build, and
+which frequently hides its C2 activity by generating requests to
+legitimate sites such as microsoft.com, bing.com and adobe.com; the
+actual payload download typically returns HTTP 404 while still carrying
+data in the response body.
 
 ## Capabilities and behavior
 
-Generic backdoor behavior driven by its modules. A signature trick per
-Malpedia: it frequently hides its C2 activity by generating requests to
-legitimate sites such as microsoft.com, bing.com and adobe.com, so noise
-traffic to major domains is part of its cover. Notably, the 8Base group ran
-a customized Phobos ransomware with SmokeLoader (Malpedia), which makes this
-family a delivery-tier cross-link to the Ransomware/Phobos dossier.
+Downloads additional modules enabling data theft, DDoS and cryptocurrency
+mining. It detects analysis environments, generates fake network traffic
+and obfuscates code, with new features plus improved encryption,
+compression and hash algorithms across generations (Zscaler). Modern
+builds register with the C2 by sending a bot ID and seller ID; the
+server answers the getload command with a payload the malware writes to
+disk and executes, and the getgrab command can pull an additional
+SmokeLoader grabber module (Zscaler).
 
 ## MITRE ATT&CK
 
@@ -33,21 +43,22 @@ No ATT&CK mapping verified from the sources reviewed this pass.
 
 ## Indicators of Compromise
 
-No hash values or C2 hosts verified from the sources reviewed this pass.
-Live feed of record: abuse.ch MalwareBazaar and ThreatFox for the
-win.smokeloader tag.
+No hash values verified from the sources reviewed this pass. Feed of
+record: abuse.ch MalwareBazaar and ThreatFox for the win.smokeloader
+tag.
 
 ## Detection and analysis
 
-The legitimate-site traffic cover is the behavioral tell worth hunting:
-module downloads dressed as requests to microsoft.com, bing.com, adobe.com.
-Modular builds make YARA rules per-version; verify build generation before
-comparing rules.
+The noise-domain C2 trick (benign-looking hostnames, 404s that carry
+payloads) is the fingerprint worth teaching analysts; watch for
+getload/getgrab protocol artifacts. Compare with
+[BumbleBee](../BumbleBee/) and [GuLoader](../GuLoader/) loaders.
 
 ## References
 
-1. Malpedia, SmokeLoader family page
-2. Malpedia, 8Base family page (Phobos + SmokeLoader pairing)
+1. Zscaler ThreatLabz, "A brief history of SmokeLoader, part 1"
+   (2026-04-16)
+2. Malpedia, SmokeLoader family page
 
 ## Last reviewed
 

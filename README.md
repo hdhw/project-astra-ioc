@@ -60,7 +60,7 @@ counts below are produced by `tools/validate.js`.
 | DarkComet | Classic commodity RAT, dev abandoned | [Families/DarkComet/](Families/DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [Families/DcRat/](Families/DcRat/) |
 | NanoCore | Cheap modular .NET RAT | [Families/NanoCore/](Families/NanoCore/) |
-| NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](NetSupport/README.md) |
+| NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](Families/NetSupport/README.md) |
 | njRAT | Classic commodity .NET RAT | [Families/njRAT/](Families/njRAT/) |
 | Orcus | Plugin-ecosystem RAT | [Families/Orcus/](Families/Orcus/) |
 | QuasarRAT | Open-source C# RAT, MITRE S0262 | [Families/QuasarRAT/](Families/QuasarRAT/) |
@@ -77,15 +77,16 @@ counts below are produced by `tools/validate.js`.
 | AZORult | Credential/card stealer with loader role | [Families/AZORult/](Families/AZORult/) |
 | BlankGrabber | Open-source Python stealer | [Families/BlankGrabber/](Families/BlankGrabber/) |
 | FormBook | Form-grabbing stealer, XLoader rebrand | [Families/FormBook/](Families/FormBook/) |
-| Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Kpot/README.md) |
+| Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Families/Kpot/README.md) |
 | Lumma | MaaS stealer | [Families/Lumma/](Families/Lumma/) |
-| Mars | Oski successor stealing browser data, crypto wallets and 2FA plugins | [Mars](Mars/README.md) |
-| Pony | Assembly-written 2011 password stealer decrypting credentials from 110+ applications | [Pony](Pony/README.md) |
+| Mars | Oski successor stealing browser data, crypto wallets and 2FA plugins | [Mars](Families/Mars/README.md) |
+| MetaStealer | RedLine-derived MaaS stealer with a Go-built macOS line aimed at businesses | [MetaStealer](Families/MetaStealer/README.md) |
+| Pony | Assembly-written 2011 password stealer decrypting credentials from 110+ applications | [Pony](Families/Pony/README.md) |
 | Raccoon | MaaS stealer, v1/v2 generations | [Families/Raccoon/](Families/Raccoon/) |
 | RedLine | MaaS stealer, taken down 2024 | [Families/RedLine/](Families/RedLine/) |
 | Rhadamanthys | C++ MaaS stealer | [Families/Rhadamanthys/](Families/Rhadamanthys/) |
 | RisePro | PrivateLoader-delivered stealer | [Families/RisePro/](Families/RisePro/) |
-| SnakeKeylogger | .NET keylogger and infostealer delivered by commodity loaders and crypters | [SnakeKeylogger](SnakeKeylogger/README.md) |
+| SnakeKeylogger | .NET keylogger and infostealer delivered by commodity loaders and crypters | [SnakeKeylogger](Families/SnakeKeylogger/README.md) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [Families/StealC/](Families/StealC/) |
 | Vidar | MaaS stealer | [Families/Vidar/](Families/Vidar/) |
 
@@ -93,19 +94,23 @@ counts below are produced by `tools/validate.js`.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
-| SmokeLoader | Modular backdoor, legit-site C2 cover | [Families/SmokeLoader/](Families/SmokeLoader/) |
-| GuLoader | VB6/shellcode downloader, CloudEyE | [Families/GuLoader/](Families/GuLoader/) |
 | BumbleBee | ISO-delivered loader, Conti/TrickBot-linked | [Families/BumbleBee/](Families/BumbleBee/) |
+| DarkGate | Delphi loader with HVNC that runs tradecraft through AutoIt scripts | [DarkGate](Families/DarkGate/README.md) |
+| GuLoader | VB6/shellcode downloader, CloudEyE | [Families/GuLoader/](Families/GuLoader/) |
+| SmokeLoader | Modular backdoor, legit-site C2 cover | [Families/SmokeLoader/](Families/SmokeLoader/) |
+| SmokeLoader | Download-and-execute backdoor from 2011 with its own module framework | [SmokeLoader](Families/SmokeLoader/README.md) |
+| SocGholish | JavaScript loader posing as fake browser updates; initial access broker (TA569) | [SocGholish](Families/SocGholish/README.md) |
 
 ### Reference: Botnets
 
 | Family | Type | Dossier |
 | --- | --- | --- |
-| Emotet | Banking trojan turned IaaS botnet/loader | [Families/Emotet/](Families/Emotet/) |
-| Necurs | Rootkit-backed spam platform from 2012 | [Families/Necurs/](Families/Necurs/) |
 | Andromeda | Gamarue, MaaS distribution platform | [Families/Andromeda/](Families/Andromeda/) |
+| Emotet | Banking trojan turned IaaS botnet/loader | [Families/Emotet/](Families/Emotet/) |
 | Gafgyt | Linux/IoT DDoS botnet, Bashlite | [Families/Gafgyt/](Families/Gafgyt/) |
 | Mirai | Foundational IoT botnet, 2016 | [Families/Mirai/](Families/Mirai/) |
+| Mozi | Peer-to-peer IoT botnet over modified DHT; disabled by a signed kill switch in 2023 | [Mozi](Families/Mozi/README.md) |
+| Necurs | Rootkit-backed spam platform from 2012 | [Families/Necurs/](Families/Necurs/) |
 
 ### Reference: Ransomware
 
@@ -127,8 +132,9 @@ counts below are produced by `tools/validate.js`.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
-| Anatsa | Android banking trojan (aka TeaBot) dropped by decoy Google Play apps | [Anatsa](Anatsa/README.md) |
-| FluBot | Self-spreading Android banking malware spread by parcel smishing; infrastructure taken down 2022 | [FluBot](FluBot/README.md) |
+| Anatsa | Android banking trojan (aka TeaBot) dropped by decoy Google Play apps | [Anatsa](Families/Anatsa/README.md) |
+| FluBot | Self-spreading Android banking malware spread by parcel smishing; infrastructure taken down 2022 | [FluBot](Families/FluBot/README.md) |
+| Joker | Android subscription-fraud family constantly re-coded to slip past Play vetting | [Joker](Families/Joker/README.md) |
 | SpyNote | Android RAT, Accessibility abuse | [Families/SpyNote/](Families/SpyNote/) |
 
 ### Reference: Banking malware
@@ -153,8 +159,8 @@ counts below are produced by `tools/validate.js`.
 | --- | --- | --- |
 | Gh0stRAT | Leaked-source RAT with espionage history | [Families/Gh0stRAT/](Families/Gh0stRAT/) |
 | PlugX | Shared espionage backdoor toolkit | [Families/PlugX/](Families/PlugX/) |
-| ShadowPad | Modular backdoor since 2015, surfaced via a 2017 supply-chain compromise | [ShadowPad](ShadowPad/README.md) |
-| Winnti | Backdoor behind the Winnti Group, first documented in gaming companies in 2011 | [Winnti](Winnti/README.md) |
+| ShadowPad | Modular backdoor since 2015, surfaced via a 2017 supply-chain compromise | [ShadowPad](Families/ShadowPad/README.md) |
+| Winnti | Backdoor behind the Winnti Group, first documented in gaming companies in 2011 | [Winnti](Families/Winnti/README.md) |
 
 ## IOC documentation policy
 
