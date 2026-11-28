@@ -59,6 +59,7 @@ counts below are produced by `tools/validate.js`.
 | AsyncRAT | Open-source C# RAT | [Families/AsyncRAT/](Families/AsyncRAT/) |
 | DarkComet | Classic commodity RAT, dev abandoned | [Families/DarkComet/](Families/DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [Families/DcRat/](Families/DcRat/) |
+| FlawedAmmyy | TA505 RAT built from leaked Ammyy Admin source code | [FlawedAmmyy](Families/FlawedAmmyy/README.md) |
 | NanoCore | Cheap modular .NET RAT | [Families/NanoCore/](Families/NanoCore/) |
 | NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](Families/NetSupport/README.md) |
 | njRAT | Classic commodity .NET RAT | [Families/njRAT/](Families/njRAT/) |
@@ -100,6 +101,7 @@ counts below are produced by `tools/validate.js`.
 | SmokeLoader | Modular backdoor, legit-site C2 cover | [Families/SmokeLoader/](Families/SmokeLoader/) |
 | SmokeLoader | Download-and-execute backdoor from 2011 with its own module framework | [SmokeLoader](Families/SmokeLoader/README.md) |
 | SocGholish | JavaScript loader posing as fake browser updates; initial access broker (TA569) | [SocGholish](Families/SocGholish/README.md) |
+| SquirrelWaffle | Malspam Office-document loader delivering QakBot and Cobalt Strike | [SquirrelWaffle](Families/SquirrelWaffle/README.md) |
 
 ### Reference: Botnets
 
@@ -116,17 +118,20 @@ counts below are produced by `tools/validate.js`.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
+| Akira | Active RaaS since 2023, VPN entry point | [Families/Akira/](Families/Akira/) |
+| ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [Families/ALPHV/](Families/ALPHV/) |
 | Chaos | Public builder, cracked by Truesec | [Families/Chaos/](Families/Chaos/) |
+| Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Families/Conti/](Families/Conti/) |
+| DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](Families/DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line | [Families/Dharma/](Families/Dharma/) |
+| Hive | RaaS operation seized by the FBI in January 2023 after 1,300+ victims | [Hive](Families/Hive/README.md) |
 | LockBit | Major RaaS operation | [Families/LockBit/](Families/LockBit/) |
+| Maze | 2019-2020 double-extortion pioneer, retired November 2020 | [Maze](Families/Maze/README.md) |
 | Phobos | RDP-delivered Dharma-lineage ransomware | [Families/Phobos/](Families/Phobos/) |
-| STOP-Djvu | Wide-reach consumer ransomware | [Families/STOP-Djvu/](Families/STOP-Djvu/) |
 | REvil | Windows + ESXi ransomware, config-documented | [Families/REvil/](Families/REvil/) |
 | Ryuk | Big-game ransomware of Wizard Spider | [Families/Ryuk/](Families/Ryuk/) |
+| STOP-Djvu | Wide-reach consumer ransomware | [Families/STOP-Djvu/](Families/STOP-Djvu/) |
 | WannaCry | 2017 EternalBlue ransomware worm | [Families/WannaCry/](Families/WannaCry/) |
-| ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [Families/ALPHV/](Families/ALPHV/) |
-| Akira | Active RaaS since 2023, VPN entry point | [Families/Akira/](Families/Akira/) |
-| Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Families/Conti/](Families/Conti/) |
 
 ### Reference: Mobile
 

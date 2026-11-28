@@ -39,3 +39,7 @@ logging, password recovery) with dated but stable tooling.
 ## Last reviewed
 
 2026-11-28
+
+## Aliases
+
+Microsoft detects this family as Win32/Fynloski.

@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Hive
 
 > Ransomware-as-a-service outfit the FBI spent months inside before

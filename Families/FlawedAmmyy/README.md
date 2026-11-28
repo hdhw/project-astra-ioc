@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # FlawedAmmyy
 
 > A RAT built from leaked Ammyy Admin source code, fielded by criminal

@@ -34,6 +34,7 @@ index links and counts.
 | AsyncRAT | Open-source C# RAT | [AsyncRAT/](AsyncRAT/) |
 | DarkComet | Classic commodity RAT, dev abandoned | [DarkComet/](DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [DcRat/](DcRat/) |
+| FlawedAmmyy | TA505 RAT built from leaked Ammyy Admin source code | [FlawedAmmyy](FlawedAmmyy/README.md) |
 | NanoCore | Cheap modular .NET RAT, $25 tier | [NanoCore/](NanoCore/) |
 | NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](NetSupport/README.md) |
 | njRAT | Classic commodity .NET RAT | [njRAT/](njRAT/) |
@@ -75,6 +76,7 @@ index links and counts.
 | SmokeLoader | Modular backdoor, legit-site C2 cover | [SmokeLoader/](SmokeLoader/) |
 | SmokeLoader | Download-and-execute backdoor from 2011 with its own module framework | [SmokeLoader](SmokeLoader/README.md) |
 | SocGholish | JavaScript loader posing as fake browser updates; initial access broker (TA569) | [SocGholish](SocGholish/README.md) |
+| SquirrelWaffle | Malspam Office-document loader delivering QakBot and Cobalt Strike | [SquirrelWaffle](SquirrelWaffle/README.md) |
 
 ### Reference: Botnets
 
@@ -91,17 +93,20 @@ index links and counts.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
+| Akira | Active RaaS since 2023, VPN entry point | [Akira/](Akira/) |
+| ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [ALPHV/](ALPHV/) |
 | Chaos | Public builder, cracked by Truesec | [Chaos/](Chaos/) |
+| Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Conti/](Conti/) |
+| DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line, Phobos ancestor | [Dharma/](Dharma/) |
+| Hive | RaaS operation seized by the FBI in January 2023 after 1,300+ victims | [Hive](Hive/README.md) |
 | LockBit | Major RaaS operation | [LockBit/](LockBit/) |
+| Maze | 2019-2020 double-extortion pioneer, retired November 2020 | [Maze](Maze/README.md) |
 | Phobos | RDP-delivered Dharma-lineage ransomware | [Phobos/](Phobos/) |
-| STOP-Djvu | Wide-reach consumer ransomware | [STOP-Djvu/](STOP-Djvu/) |
 | REvil | Windows + ESXi ransomware, config-documented | [REvil/](REvil/) |
 | Ryuk | Big-game ransomware of Wizard Spider | [Ryuk/](Ryuk/) |
+| STOP-Djvu | Wide-reach consumer ransomware | [STOP-Djvu/](STOP-Djvu/) |
 | WannaCry | 2017 EternalBlue ransomware worm | [WannaCry/](WannaCry/) |
-| ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [ALPHV/](ALPHV/) |
-| Akira | Active RaaS since 2023, VPN entry point | [Akira/](Akira/) |
-| Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Conti/](Conti/) |
 
 ### Reference: Mobile
 

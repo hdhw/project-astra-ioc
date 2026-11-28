@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # DarkSide
 
 > Ransomware-as-a-service crew behind the May 2021 Colonial Pipeline

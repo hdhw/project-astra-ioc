@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Maze
 
 > The 2019-2020 ransomware operation that popularized public data leaks,
