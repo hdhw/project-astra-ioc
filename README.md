@@ -64,7 +64,6 @@ counts below are produced by `tools/validate.js`.
 | Remcos | Closed-source RAT sold as pro tool | [Families/Remcos/](Families/Remcos/) |
 | VenomRAT | Quasar-based commodity RAT | [Families/VenomRAT/](Families/VenomRAT/) |
 | XWorm | Modern commodity .NET RAT | [Families/XWorm/](Families/XWorm/) |
-
 | WarzoneRAT | AutoIT-wrapped RAT/stealer, Ave Maria | [Families/WarzoneRAT/](Families/WarzoneRAT/) |
 
 ### Reference: Stealers, grabbers and keyloggers
@@ -79,7 +78,6 @@ counts below are produced by `tools/validate.js`.
 | Rhadamanthys | C++ MaaS stealer | [Families/Rhadamanthys/](Families/Rhadamanthys/) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [Families/StealC/](Families/StealC/) |
 | Vidar | MaaS stealer | [Families/Vidar/](Families/Vidar/) |
-
 | Raccoon | MaaS stealer, v1/v2 generations | [Families/Raccoon/](Families/Raccoon/) |
 | RisePro | PrivateLoader-delivered stealer | [Families/RisePro/](Families/RisePro/) |
 | AZORult | Credential/card stealer with loader role | [Families/AZORult/](Families/AZORult/) |

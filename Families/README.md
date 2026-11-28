@@ -39,7 +39,6 @@ index links and counts.
 | Remcos | Closed-source RAT sold as pro tool | [Remcos/](Remcos/) |
 | VenomRAT | Quasar-based commodity RAT | [VenomRAT/](VenomRAT/) |
 | XWorm | Modern commodity .NET RAT | [XWorm/](XWorm/) |
-
 | WarzoneRAT | AutoIT-wrapped RAT/stealer, Ave Maria | [WarzoneRAT/](WarzoneRAT/) |
 
 ### Reference: Stealers, grabbers and keyloggers
@@ -54,7 +53,6 @@ index links and counts.
 | Rhadamanthys | C++ MaaS stealer, layered loader | [Rhadamanthys/](Rhadamanthys/) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [StealC/](StealC/) |
 | Vidar | MaaS stealer, resurgence under Vidar 2.0 | [Vidar/](Vidar/) |
-
 | Raccoon | MaaS stealer, v1/v2 generations | [Raccoon/](Raccoon/) |
 | RisePro | PrivateLoader-delivered stealer | [RisePro/](RisePro/) |
 | AZORult | Credential/card stealer with loader role | [AZORult/](AZORult/) |
