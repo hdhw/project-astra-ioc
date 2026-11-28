@@ -62,12 +62,18 @@ index links and counts.
 | Family | Type | Dossier |
 | --- | --- | --- |
 | SmokeLoader | Modular backdoor, legit-site C2 cover | [SmokeLoader/](SmokeLoader/) |
+| GuLoader | VB6/shellcode downloader, CloudEyE | [GuLoader/](GuLoader/) |
+| BumbleBee | ISO-delivered loader, Conti/TrickBot-linked | [BumbleBee/](BumbleBee/) |
 
 ### Reference: Botnets
 
 | Family | Type | Dossier |
 | --- | --- | --- |
 | Emotet | Banking trojan turned IaaS botnet/loader | [Emotet/](Emotet/) |
+| Necurs | Rootkit-backed spam platform from 2012 | [Necurs/](Necurs/) |
+| Andromeda | Gamarue, MaaS distribution platform | [Andromeda/](Andromeda/) |
+| Gafgyt | Linux/IoT DDoS botnet, Bashlite | [Gafgyt/](Gafgyt/) |
+| Mirai | Foundational IoT botnet, 2016 | [Mirai/](Mirai/) |
 
 ### Reference: Ransomware
 
