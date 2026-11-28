@@ -35,6 +35,7 @@ index links and counts.
 | DarkComet | Classic commodity RAT, dev abandoned | [DarkComet/](DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [DcRat/](DcRat/) |
 | FlawedAmmyy | TA505 RAT built from leaked Ammyy Admin source code | [FlawedAmmyy](FlawedAmmyy/README.md) |
+| ImminentMonitor | Commodity RAT sold 2012-2019 until a takedown; cracked builds persist | [ImminentMonitor](ImminentMonitor/README.md) |
 | NanoCore | Cheap modular .NET RAT, $25 tier | [NanoCore/](NanoCore/) |
 | NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](NetSupport/README.md) |
 | njRAT | Classic commodity .NET RAT | [njRAT/](njRAT/) |
@@ -50,7 +51,9 @@ index links and counts.
 | Family | Type | Dossier |
 | --- | --- | --- |
 | AgentTesla | .NET keylogger / stealer, MITRE S0331 | [AgentTesla/](AgentTesla/) |
+| Atomic | Dominant macOS infostealer (AMOS), delivered via ClickFix and poisoned search | [Atomic](Atomic/README.md) |
 | AZORult | Credential/card stealer with loader role | [AZORult/](AZORult/) |
+| Banshee | macOS MaaS stealer sold with full source code in October 2024 | [Banshee](Banshee/README.md) |
 | BlankGrabber | Open-source Python stealer, webhook exfil | [BlankGrabber/](BlankGrabber/) |
 | FormBook | Form-grabbing stealer, XLoader rebrand | [FormBook/](FormBook/) |
 | Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Kpot/README.md) |
@@ -115,15 +118,18 @@ index links and counts.
 | Anatsa | Android banking trojan (aka TeaBot) dropped by decoy Google Play apps | [Anatsa](Anatsa/README.md) |
 | FluBot | Self-spreading Android banking malware spread by parcel smishing; infrastructure taken down 2022 | [FluBot](FluBot/README.md) |
 | Joker | Android subscription-fraud family constantly re-coded to slip past Play vetting | [Joker](Joker/README.md) |
+| Predator | Commercial spyware from Intellexa delivered through five zero-days | [Predator](Predator/README.md) |
 | SpyNote | Android RAT, Accessibility-service abuse | [SpyNote/](SpyNote/) |
+| Triada | System-level Android trojan pre-installed in budget-phone firmware | [Triada](Triada/README.md) |
 ### Reference: Banking malware
 
 | Family | Type | Dossier |
 | --- | --- | --- |
-| Zeus | Landmark banking trojan, 2011 source leak | [Zeus/](Zeus/) |
-| TrickBot | Dyre-derived modular banking trojan | [TrickBot/](TrickBot/) |
-| QakBot | Banking trojan turned ransomware loader | [QakBot/](QakBot/) |
 | IcedID | Banking trojan turned loader | [IcedID/](IcedID/) |
+| QakBot | Banking trojan turned ransomware loader | [QakBot/](QakBot/) |
+| TrickBot | Dyre-derived modular banking trojan | [TrickBot/](TrickBot/) |
+| Zeus | Landmark banking trojan, 2011 source leak | [Zeus/](Zeus/) |
+| Zloader | Zeus-line loader turned banking trojan, revived by the 2019 malspam surge | [Zloader](Zloader/README.md) |
 ### Reference: Wipers
 
 | Family | Type | Dossier |

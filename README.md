@@ -60,6 +60,7 @@ counts below are produced by `tools/validate.js`.
 | DarkComet | Classic commodity RAT, dev abandoned | [Families/DarkComet/](Families/DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [Families/DcRat/](Families/DcRat/) |
 | FlawedAmmyy | TA505 RAT built from leaked Ammyy Admin source code | [FlawedAmmyy](Families/FlawedAmmyy/README.md) |
+| ImminentMonitor | Commodity RAT sold 2012-2019 until a takedown; cracked builds persist | [ImminentMonitor](Families/ImminentMonitor/README.md) |
 | NanoCore | Cheap modular .NET RAT | [Families/NanoCore/](Families/NanoCore/) |
 | NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](Families/NetSupport/README.md) |
 | njRAT | Classic commodity .NET RAT | [Families/njRAT/](Families/njRAT/) |
@@ -75,7 +76,9 @@ counts below are produced by `tools/validate.js`.
 | Family | Type | Dossier |
 | --- | --- | --- |
 | AgentTesla | .NET keylogger / stealer, MITRE S0331 | [Families/AgentTesla/](Families/AgentTesla/) |
+| Atomic | Dominant macOS infostealer (AMOS), delivered via ClickFix and poisoned search | [Atomic](Families/Atomic/README.md) |
 | AZORult | Credential/card stealer with loader role | [Families/AZORult/](Families/AZORult/) |
+| Banshee | macOS MaaS stealer sold with full source code in October 2024 | [Banshee](Families/Banshee/README.md) |
 | BlankGrabber | Open-source Python stealer | [Families/BlankGrabber/](Families/BlankGrabber/) |
 | FormBook | Form-grabbing stealer, XLoader rebrand | [Families/FormBook/](Families/FormBook/) |
 | Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Families/Kpot/README.md) |
@@ -140,16 +143,19 @@ counts below are produced by `tools/validate.js`.
 | Anatsa | Android banking trojan (aka TeaBot) dropped by decoy Google Play apps | [Anatsa](Families/Anatsa/README.md) |
 | FluBot | Self-spreading Android banking malware spread by parcel smishing; infrastructure taken down 2022 | [FluBot](Families/FluBot/README.md) |
 | Joker | Android subscription-fraud family constantly re-coded to slip past Play vetting | [Joker](Families/Joker/README.md) |
+| Predator | Commercial spyware from Intellexa delivered through five zero-days | [Predator](Families/Predator/README.md) |
 | SpyNote | Android RAT, Accessibility abuse | [Families/SpyNote/](Families/SpyNote/) |
+| Triada | System-level Android trojan pre-installed in budget-phone firmware | [Triada](Families/Triada/README.md) |
 
 ### Reference: Banking malware
 
 | Family | Type | Dossier |
 | --- | --- | --- |
-| Zeus | Landmark banking trojan, 2011 source leak | [Families/Zeus/](Families/Zeus/) |
-| TrickBot | Dyre-derived modular banking trojan | [Families/TrickBot/](Families/TrickBot/) |
-| QakBot | Banking trojan turned ransomware loader, MITRE S0650 | [Families/QakBot/](Families/QakBot/) |
 | IcedID | Banking trojan turned loader | [Families/IcedID/](Families/IcedID/) |
+| QakBot | Banking trojan turned ransomware loader, MITRE S0650 | [Families/QakBot/](Families/QakBot/) |
+| TrickBot | Dyre-derived modular banking trojan | [Families/TrickBot/](Families/TrickBot/) |
+| Zeus | Landmark banking trojan, 2011 source leak | [Families/Zeus/](Families/Zeus/) |
+| Zloader | Zeus-line loader turned banking trojan, revived by the 2019 malspam surge | [Zloader](Families/Zloader/README.md) |
 
 ### Reference: Wipers
 
