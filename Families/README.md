@@ -80,10 +80,12 @@ index links and counts.
 | BumbleBee | ISO-delivered loader, Conti/TrickBot-linked | [BumbleBee/](BumbleBee/) |
 | DarkGate | Delphi loader with HVNC that runs tradecraft through AutoIt scripts | [DarkGate](DarkGate/README.md) |
 | GuLoader | VB6/shellcode downloader, CloudEyE | [GuLoader/](GuLoader/) |
+| Hancitor | Malspam macro loader (Chanitor) that fed Zloader for two years | [Hancitor](Hancitor/README.md) |
 | SmokeLoader | Modular backdoor, legit-site C2 cover | [SmokeLoader/](SmokeLoader/) |
 | SmokeLoader | Download-and-execute backdoor from 2011 with its own module framework | [SmokeLoader](SmokeLoader/README.md) |
 | SocGholish | JavaScript loader posing as fake browser updates; initial access broker (TA569) | [SocGholish](SocGholish/README.md) |
 | SquirrelWaffle | Malspam Office-document loader delivering QakBot and Cobalt Strike | [SquirrelWaffle](SquirrelWaffle/README.md) |
+| SystemBC | SOCKS5 proxy and loader servicing ransomware intrusions since 2019 | [SystemBC](SystemBC/README.md) |
 
 ### Reference: File infectors and viruses
 
@@ -115,17 +117,22 @@ index links and counts.
 | --- | --- | --- |
 | Akira | Active RaaS since 2023, VPN entry point | [Akira/](Akira/) |
 | ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [ALPHV/](ALPHV/) |
+| Cerber | 2016 RaaS giant with millions of infections at $500-$1,000 ransoms | [Cerber](Cerber/README.md) |
 | Chaos | Public builder, cracked by Truesec | [Chaos/](Chaos/) |
+| Cl0p | Data-theft extortion behind the 2023 MOVEit zero-day blitz | [Cl0p](Cl0p/README.md) |
 | Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Conti/](Conti/) |
 | CryptoLocker | The 2013 template-setter, spread via the GameOver ZeuS botnet | [CryptoLocker](CryptoLocker/README.md) |
+| CryptoWall | 2013-2014 distribution leader per Dell SecureWorks CTU | [CryptoWall](CryptoWall/README.md) |
 | DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line, Phobos ancestor | [Dharma/](Dharma/) |
 | Egregor | Sekhmet-code ransomware that absorbed the Maze operation in 2020 | [Egregor](Egregor/README.md) |
 | GandCrab | Loud 2018-2019 RaaS whose developers rebranded as REvil | [GandCrab](GandCrab/README.md) |
 | Hive | RaaS operation seized by the FBI in January 2023 after 1,300+ victims | [Hive](Hive/README.md) |
 | LockBit | Major RaaS operation | [LockBit/](LockBit/) |
+| Locky | High-volume 2016-2017 ransomware; .locky and .lukitus extensions | [Locky](Locky/README.md) |
 | Maze | 2019-2020 double-extortion pioneer, retired November 2020 | [Maze](Maze/README.md) |
 | MedusaLocker | RDP-first RaaS family, affiliates keep 55-60 percent of ransoms | [MedusaLocker](MedusaLocker/README.md) |
+| NetWalker | RaaS born as Mailto; leak site seized in early 2021 | [NetWalker](NetWalker/README.md) |
 | Petya | NotPetya outbreak June 2017: ransomware in name, wiper in effect | [Petya](Petya/README.md) |
 | Phobos | RDP-delivered Dharma-lineage ransomware | [Phobos/](Phobos/) |
 | Phobos | Ransomware delivered via hacked RDP; 8Base uses a customized build | [Phobos](Phobos/README.md) |
@@ -134,6 +141,7 @@ index links and counts.
 | STOP-Djvu | Wide-reach consumer ransomware | [STOP-Djvu/](STOP-Djvu/) |
 | StopDjvu | Consumer ransomware behind cracked-software downloads since 2018 | [StopDjvu](StopDjvu/README.md) |
 | WannaCry | 2017 EternalBlue ransomware worm | [WannaCry/](WannaCry/) |
+| WastedLocker | Evil Corp high-value ransomware, demands above $10 million | [WastedLocker](WastedLocker/README.md) |
 
 ### Reference: Mobile
 
