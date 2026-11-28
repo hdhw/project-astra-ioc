@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # SpyNote
 
 > Long-standing Android RAT whose leaked source seeded a family of

@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # XWorm
 
 Defensive reference for the XWorm family from **project astra**. Compiled

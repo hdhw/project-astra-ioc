@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # NanoCore
 
 > .NET remote access trojan sold cheaply and used by criminals and, per

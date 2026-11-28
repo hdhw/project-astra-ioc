@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # GuLoader (CloudEyE)
 
 > VB6-wrapped shellcode downloader that has shipped the commodity

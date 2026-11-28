@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # BlankGrabber
 
 Defensive reference for the BlankGrabber family from **project astra**.

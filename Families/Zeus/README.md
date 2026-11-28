@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Zeus
 
 > One of the most influential banking trojans in malware history; its 2011

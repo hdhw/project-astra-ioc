@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Andromeda
 
 > Modular Windows bot family first observed 2011, a decade-long

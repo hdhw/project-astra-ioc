@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Raccoon
 
 > MaaS information stealer active since at least 2019, sold for $75 a week

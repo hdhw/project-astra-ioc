@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Akira
 
 > Ransomware-as-a-service operation first observed March 2023, still

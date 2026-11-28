@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # DarkComet
 
 Defensive reference for the DarkComet family from **project astra**.

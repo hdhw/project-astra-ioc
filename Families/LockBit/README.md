@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # LockBit
 
 Defensive reference for the LockBit family from **project astra**. Compiled

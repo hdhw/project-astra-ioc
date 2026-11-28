@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # REvil
 
 > Ransomware family documented across Windows and ESXi builds, with a

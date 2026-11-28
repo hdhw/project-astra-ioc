@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Gafgyt (Bashlite)
 
 > Linux/IoT DDoS botnet family first discovered 2014, one of the two

@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # RATon ("W Raton")
 
 Windows RAT builder kit, distributed as a password-protected zip

@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # VenomRAT
 
 Defensive reference for the VenomRAT family from **project astra**.

@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # SmokeLoader
 
 > Generic modular backdoor whose capabilities depend on the modules packed

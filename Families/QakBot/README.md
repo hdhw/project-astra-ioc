@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # QakBot
 
 > Modular banking trojan active since at least 2007 that evolved into a

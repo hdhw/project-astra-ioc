@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # BumbleBee
 
 > ISO-delivered custom loader named for its unique "bumblebee" user-agent,

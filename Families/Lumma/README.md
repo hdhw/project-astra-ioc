@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Lumma
 
 Defensive reference for the Lumma Stealer family from **project astra**.

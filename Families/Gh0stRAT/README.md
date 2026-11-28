@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Gh0st RAT
 
 > Windows remote access tool famous for its source-code spread and its use

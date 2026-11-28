@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # ALPHV (BlackCat)
 
 > Rust-written ransomware-as-a-service family active since November 2021,

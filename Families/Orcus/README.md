@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Orcus
 
 > RAT advertised as a remote administration tool since early 2016,

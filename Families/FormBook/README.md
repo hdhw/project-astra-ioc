@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # FormBook
 
 > Long-running Windows infostealer, also distributed under the rebrand

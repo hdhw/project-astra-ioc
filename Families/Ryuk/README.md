@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Ryuk
 
 > Big-game ransomware operated by Wizard Spider's Grim Spider subset since

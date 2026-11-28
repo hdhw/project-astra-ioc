@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # TrickBot
 
 > Financial trojan believed to be a derivative of Dyre, grown into a

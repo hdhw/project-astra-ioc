@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Rhadamanthys
 
 Defensive reference for the Rhadamanthys family from **project astra**.

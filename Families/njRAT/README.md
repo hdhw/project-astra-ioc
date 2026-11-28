@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # njRAT
 
 Defensive reference for the njRAT family from **project astra**. Compiled

@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # WannaCry
 
 > The 2017 self-propagating ransomware worm built on EternalBlue and

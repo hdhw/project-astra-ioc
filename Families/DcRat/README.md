@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # DcRat
 
 Defensive reference for the DcRat family from **project astra**. Compiled

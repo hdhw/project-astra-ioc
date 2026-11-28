@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="180" alt="project astra"></p>
+
 # Families
 
 Index of malware families tracked by **project astra**.
@@ -33,29 +35,34 @@ index links and counts.
 | DarkComet | Classic commodity RAT, dev abandoned | [DarkComet/](DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [DcRat/](DcRat/) |
 | NanoCore | Cheap modular .NET RAT, $25 tier | [NanoCore/](NanoCore/) |
+| NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](NetSupport/README.md) |
 | njRAT | Classic commodity .NET RAT | [njRAT/](njRAT/) |
 | Orcus | Plugin-ecosystem RAT since 2016 | [Orcus/](Orcus/) |
 | QuasarRAT | Open-source C# RAT, MITRE S0262 | [QuasarRAT/](QuasarRAT/) |
 | Remcos | Closed-source RAT sold as pro tool | [Remcos/](Remcos/) |
 | VenomRAT | Quasar-based commodity RAT | [VenomRAT/](VenomRAT/) |
-| XWorm | Modern commodity .NET RAT | [XWorm/](XWorm/) |
 | WarzoneRAT | AutoIT-wrapped RAT/stealer, Ave Maria | [WarzoneRAT/](WarzoneRAT/) |
+| XWorm | Modern commodity .NET RAT | [XWorm/](XWorm/) |
 
 ### Reference: Stealers, grabbers and keyloggers
 
 | Family | Type | Dossier |
 | --- | --- | --- |
 | AgentTesla | .NET keylogger / stealer, MITRE S0331 | [AgentTesla/](AgentTesla/) |
+| AZORult | Credential/card stealer with loader role | [AZORult/](AZORult/) |
 | BlankGrabber | Open-source Python stealer, webhook exfil | [BlankGrabber/](BlankGrabber/) |
 | FormBook | Form-grabbing stealer, XLoader rebrand | [FormBook/](FormBook/) |
+| Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Kpot/README.md) |
 | Lumma | MaaS stealer, taken down and back | [Lumma/](Lumma/) |
+| Mars | Oski successor stealing browser data, crypto wallets and 2FA plugins | [Mars](Mars/README.md) |
+| Pony | Assembly-written 2011 password stealer decrypting credentials from 110+ applications | [Pony](Pony/README.md) |
+| Raccoon | MaaS stealer, v1/v2 generations | [Raccoon/](Raccoon/) |
 | RedLine | MaaS stealer, taken down 2024 | [RedLine/](RedLine/) |
 | Rhadamanthys | C++ MaaS stealer, layered loader | [Rhadamanthys/](Rhadamanthys/) |
+| RisePro | PrivateLoader-delivered stealer | [RisePro/](RisePro/) |
+| SnakeKeylogger | .NET keylogger and infostealer delivered by commodity loaders and crypters | [SnakeKeylogger](SnakeKeylogger/README.md) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [StealC/](StealC/) |
 | Vidar | MaaS stealer, resurgence under Vidar 2.0 | [Vidar/](Vidar/) |
-| Raccoon | MaaS stealer, v1/v2 generations | [Raccoon/](Raccoon/) |
-| RisePro | PrivateLoader-delivered stealer | [RisePro/](RisePro/) |
-| AZORult | Credential/card stealer with loader role | [AZORult/](AZORult/) |
 
 ### Reference: Loaders
 
@@ -95,6 +102,8 @@ index links and counts.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
+| Anatsa | Android banking trojan (aka TeaBot) dropped by decoy Google Play apps | [Anatsa](Anatsa/README.md) |
+| FluBot | Self-spreading Android banking malware spread by parcel smishing; infrastructure taken down 2022 | [FluBot](FluBot/README.md) |
 | SpyNote | Android RAT, Accessibility-service abuse | [SpyNote/](SpyNote/) |
 ### Reference: Banking malware
 
@@ -116,4 +125,6 @@ index links and counts.
 | --- | --- | --- |
 | Gh0stRAT | Leaked-source RAT with espionage history | [Gh0stRAT/](Gh0stRAT/) |
 | PlugX | Shared espionage backdoor toolkit | [PlugX/](PlugX/) |
+| ShadowPad | Modular backdoor since 2015, surfaced via a 2017 supply-chain compromise | [ShadowPad](ShadowPad/README.md) |
+| Winnti | Backdoor behind the Winnti Group, first documented in gaming companies in 2011 | [Winnti](Winnti/README.md) |
 

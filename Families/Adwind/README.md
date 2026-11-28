@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Adwind
 
 > Generic name for a family of Java-based RATs sold as malware-as-a-service,

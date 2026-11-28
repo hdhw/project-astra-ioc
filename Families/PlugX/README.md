@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # PlugX
 
 > RAT family around since 2008 used as a full-control backdoor, one of the

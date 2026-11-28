@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # IcedID
 
 > Banking malware turned loader, first observed 2017, a fixture of the

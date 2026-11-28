@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # WarzoneRAT (Ave Maria)
 
 > Information stealer / RAT wrapped in AutoIT, with a documented

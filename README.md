@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="180" alt="project astra"></p>
+
 # project-astra
 
 An independent, defensive malware threat-intelligence catalog. Every
@@ -58,29 +60,34 @@ counts below are produced by `tools/validate.js`.
 | DarkComet | Classic commodity RAT, dev abandoned | [Families/DarkComet/](Families/DarkComet/) |
 | DcRat | Commodity .NET RAT, builder kit | [Families/DcRat/](Families/DcRat/) |
 | NanoCore | Cheap modular .NET RAT | [Families/NanoCore/](Families/NanoCore/) |
+| NetSupport | Abused legitimate remote-support tool acting as a full remote-access trojan | [NetSupport](NetSupport/README.md) |
 | njRAT | Classic commodity .NET RAT | [Families/njRAT/](Families/njRAT/) |
 | Orcus | Plugin-ecosystem RAT | [Families/Orcus/](Families/Orcus/) |
 | QuasarRAT | Open-source C# RAT, MITRE S0262 | [Families/QuasarRAT/](Families/QuasarRAT/) |
 | Remcos | Closed-source RAT sold as pro tool | [Families/Remcos/](Families/Remcos/) |
 | VenomRAT | Quasar-based commodity RAT | [Families/VenomRAT/](Families/VenomRAT/) |
-| XWorm | Modern commodity .NET RAT | [Families/XWorm/](Families/XWorm/) |
 | WarzoneRAT | AutoIT-wrapped RAT/stealer, Ave Maria | [Families/WarzoneRAT/](Families/WarzoneRAT/) |
+| XWorm | Modern commodity .NET RAT | [Families/XWorm/](Families/XWorm/) |
 
 ### Reference: Stealers, grabbers and keyloggers
 
 | Family | Type | Dossier |
 | --- | --- | --- |
 | AgentTesla | .NET keylogger / stealer, MITRE S0331 | [Families/AgentTesla/](Families/AgentTesla/) |
+| AZORult | Credential/card stealer with loader role | [Families/AZORult/](Families/AZORult/) |
 | BlankGrabber | Open-source Python stealer | [Families/BlankGrabber/](Families/BlankGrabber/) |
 | FormBook | Form-grabbing stealer, XLoader rebrand | [Families/FormBook/](Families/FormBook/) |
+| Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Kpot/README.md) |
 | Lumma | MaaS stealer | [Families/Lumma/](Families/Lumma/) |
+| Mars | Oski successor stealing browser data, crypto wallets and 2FA plugins | [Mars](Mars/README.md) |
+| Pony | Assembly-written 2011 password stealer decrypting credentials from 110+ applications | [Pony](Pony/README.md) |
+| Raccoon | MaaS stealer, v1/v2 generations | [Families/Raccoon/](Families/Raccoon/) |
 | RedLine | MaaS stealer, taken down 2024 | [Families/RedLine/](Families/RedLine/) |
 | Rhadamanthys | C++ MaaS stealer | [Families/Rhadamanthys/](Families/Rhadamanthys/) |
+| RisePro | PrivateLoader-delivered stealer | [Families/RisePro/](Families/RisePro/) |
+| SnakeKeylogger | .NET keylogger and infostealer delivered by commodity loaders and crypters | [SnakeKeylogger](SnakeKeylogger/README.md) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [Families/StealC/](Families/StealC/) |
 | Vidar | MaaS stealer | [Families/Vidar/](Families/Vidar/) |
-| Raccoon | MaaS stealer, v1/v2 generations | [Families/Raccoon/](Families/Raccoon/) |
-| RisePro | PrivateLoader-delivered stealer | [Families/RisePro/](Families/RisePro/) |
-| AZORult | Credential/card stealer with loader role | [Families/AZORult/](Families/AZORult/) |
 
 ### Reference: Loaders and downloaders
 
@@ -120,6 +127,8 @@ counts below are produced by `tools/validate.js`.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
+| Anatsa | Android banking trojan (aka TeaBot) dropped by decoy Google Play apps | [Anatsa](Anatsa/README.md) |
+| FluBot | Self-spreading Android banking malware spread by parcel smishing; infrastructure taken down 2022 | [FluBot](FluBot/README.md) |
 | SpyNote | Android RAT, Accessibility abuse | [Families/SpyNote/](Families/SpyNote/) |
 
 ### Reference: Banking malware
@@ -144,6 +153,8 @@ counts below are produced by `tools/validate.js`.
 | --- | --- | --- |
 | Gh0stRAT | Leaked-source RAT with espionage history | [Families/Gh0stRAT/](Families/Gh0stRAT/) |
 | PlugX | Shared espionage backdoor toolkit | [Families/PlugX/](Families/PlugX/) |
+| ShadowPad | Modular backdoor since 2015, surfaced via a 2017 supply-chain compromise | [ShadowPad](ShadowPad/README.md) |
+| Winnti | Backdoor behind the Winnti Group, first documented in gaming companies in 2011 | [Winnti](Winnti/README.md) |
 
 ## IOC documentation policy
 

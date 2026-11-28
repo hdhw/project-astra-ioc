@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # HermeticWiper
 
 > Destructive wiper deployed against Ukrainian entities the day before

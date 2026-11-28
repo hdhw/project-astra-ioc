@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # STOP/Djvu
 
 Defensive reference for the STOP (Djvu) ransomware family from **project

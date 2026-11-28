@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Chaos
 
 Defensive reference for the Chaos family from **project astra**. Compiled

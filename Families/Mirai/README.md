@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Mirai
 
 > The botnet that made IoT compromise mainstream, first identified August

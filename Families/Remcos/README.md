@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Remcos
 
 Defensive reference for the Remcos family from **project astra**. Compiled

@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # AsyncRAT
 
 Defensive reference for the AsyncRAT family from **project astra**. Compiled

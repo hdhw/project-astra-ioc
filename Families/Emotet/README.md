@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Emotet
 
 > Banking trojan turned botnet and loader, once called "the world's most

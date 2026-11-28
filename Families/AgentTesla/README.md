@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # Agent Tesla
 
 > Widely used .NET commercial keylogger and information stealer whose leaked

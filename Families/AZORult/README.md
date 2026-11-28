@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # AZORult
 
 > Credential and payment-card stealer with loader features, documented in

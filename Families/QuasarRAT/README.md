@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # QuasarRAT
 
 Defensive reference for the QuasarRAT family from **project astra**.

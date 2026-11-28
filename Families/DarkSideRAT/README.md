@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.png" width="140" alt="project astra"></p>
+
 # DarkSideRAT
 
 Defensive IOC intelligence for the DarkSideRAT family and the `darkside[.]cy` infrastructure cluster, from **project astra**. Static analysis only; samples are never executed and no binaries are hosted here.
