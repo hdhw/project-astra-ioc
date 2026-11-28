@@ -95,6 +95,7 @@ counts below are produced by `tools/validate.js`.
 | StealC | C++ MaaS stealer, disrupted June 2026 | [Families/StealC/](Families/StealC/) |
 | Vidar | MaaS stealer | [Families/Vidar/](Families/Vidar/) |
 | Vidar | Arkei-forked MaaS stealer that can also drop ransomware | [Vidar](Families/Vidar/README.md) |
+| XLoader | Formbook rebrand that crossed to macOS; XLNG magic value | [XLoader](Families/XLoader/README.md) |
 
 ### Reference: Loaders and downloaders
 
@@ -129,6 +130,7 @@ counts below are produced by `tools/validate.js`.
 | Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Families/Conti/](Families/Conti/) |
 | DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](Families/DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line | [Families/Dharma/](Families/Dharma/) |
+| Egregor | Sekhmet-code ransomware that absorbed the Maze operation in 2020 | [Egregor](Families/Egregor/README.md) |
 | GandCrab | Loud 2018-2019 RaaS whose developers rebranded as REvil | [GandCrab](Families/GandCrab/README.md) |
 | Hive | RaaS operation seized by the FBI in January 2023 after 1,300+ victims | [Hive](Families/Hive/README.md) |
 | LockBit | Major RaaS operation | [Families/LockBit/](Families/LockBit/) |
@@ -140,6 +142,7 @@ counts below are produced by `tools/validate.js`.
 | REvil | Windows + ESXi ransomware, config-documented | [Families/REvil/](Families/REvil/) |
 | Ryuk | Big-game ransomware of Wizard Spider | [Families/Ryuk/](Families/Ryuk/) |
 | STOP-Djvu | Wide-reach consumer ransomware | [Families/STOP-Djvu/](Families/STOP-Djvu/) |
+| StopDjvu | Consumer ransomware behind cracked-software downloads since 2018 | [StopDjvu](Families/StopDjvu/README.md) |
 | WannaCry | 2017 EternalBlue ransomware worm | [Families/WannaCry/](Families/WannaCry/) |
 
 ### Reference: Mobile
@@ -157,6 +160,8 @@ counts below are produced by `tools/validate.js`.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
+| Dridex | Evil Corp banking botnet delivered through Word macros | [Dridex](Families/Dridex/README.md) |
+| Gozi | Gozi/ISFB/Ursnif banking dynasty, born from a 2010 source leak | [Gozi](Families/Gozi/README.md) |
 | IcedID | Banking trojan turned loader | [Families/IcedID/](Families/IcedID/) |
 | QakBot | Banking trojan turned ransomware loader, MITRE S0650 | [Families/QakBot/](Families/QakBot/) |
 | TrickBot | Dyre-derived modular banking trojan | [Families/TrickBot/](Families/TrickBot/) |

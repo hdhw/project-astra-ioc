@@ -70,6 +70,7 @@ index links and counts.
 | StealC | C++ MaaS stealer, disrupted June 2026 | [StealC/](StealC/) |
 | Vidar | MaaS stealer, resurgence under Vidar 2.0 | [Vidar/](Vidar/) |
 | Vidar | Arkei-forked MaaS stealer that can also drop ransomware | [Vidar](Vidar/README.md) |
+| XLoader | Formbook rebrand that crossed to macOS; XLNG magic value | [XLoader](XLoader/README.md) |
 
 ### Reference: Loaders
 
@@ -104,6 +105,7 @@ index links and counts.
 | Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Conti/](Conti/) |
 | DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line, Phobos ancestor | [Dharma/](Dharma/) |
+| Egregor | Sekhmet-code ransomware that absorbed the Maze operation in 2020 | [Egregor](Egregor/README.md) |
 | GandCrab | Loud 2018-2019 RaaS whose developers rebranded as REvil | [GandCrab](GandCrab/README.md) |
 | Hive | RaaS operation seized by the FBI in January 2023 after 1,300+ victims | [Hive](Hive/README.md) |
 | LockBit | Major RaaS operation | [LockBit/](LockBit/) |
@@ -115,6 +117,7 @@ index links and counts.
 | REvil | Windows + ESXi ransomware, config-documented | [REvil/](REvil/) |
 | Ryuk | Big-game ransomware of Wizard Spider | [Ryuk/](Ryuk/) |
 | STOP-Djvu | Wide-reach consumer ransomware | [STOP-Djvu/](STOP-Djvu/) |
+| StopDjvu | Consumer ransomware behind cracked-software downloads since 2018 | [StopDjvu](StopDjvu/README.md) |
 | WannaCry | 2017 EternalBlue ransomware worm | [WannaCry/](WannaCry/) |
 
 ### Reference: Mobile
@@ -131,6 +134,8 @@ index links and counts.
 
 | Family | Type | Dossier |
 | --- | --- | --- |
+| Dridex | Evil Corp banking botnet delivered through Word macros | [Dridex](Dridex/README.md) |
+| Gozi | Gozi/ISFB/Ursnif banking dynasty, born from a 2010 source leak | [Gozi](Gozi/README.md) |
 | IcedID | Banking trojan turned loader | [IcedID/](IcedID/) |
 | QakBot | Banking trojan turned ransomware loader | [QakBot/](QakBot/) |
 | TrickBot | Dyre-derived modular banking trojan | [TrickBot/](TrickBot/) |
