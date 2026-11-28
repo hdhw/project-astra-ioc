@@ -8,10 +8,15 @@ payloads are hosted in this repository.
 
 ## Families
 
-| Folder | Family | Status |
-| --- | --- | --- |
-| [`DarkSideRAT/`](DarkSideRAT/) | DarkSideRAT (darkside.cy infrastructure) | tracking |
-| [`ratonrat/`](ratonrat/) | RATon ("W Raton") builder kit | tracking |
+Everything lives under [`Families/`](Families/). The full index, with status
+per family, is in [`Families/README.md`](Families/README.md). In short:
+
+- **RAT**: DarkSideRAT, RATon, XWorm, AsyncRAT, njRAT, Remcos
+- **Infostealer**: Lumma, RedLine, Vidar
+- **Ransomware**: LockBit, STOP/Djvu
+
+DarkSideRAT and RATon carry first-party astra analysis; the other nine are
+reference dossiers built from cited public sources.
 
 ## Method
 
