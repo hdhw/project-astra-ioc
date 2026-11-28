@@ -33,3 +33,7 @@ logging, password recovery) with dated but stable tooling.
 
 1. Malpedia, DarkComet family page
 2. abuse.ch ThreatFox, win.darkcomet IOC tag
+
+## Last reviewed
+
+2026-11-28

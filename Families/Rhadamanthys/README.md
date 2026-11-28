@@ -37,3 +37,7 @@ verify against current abuse.ch feeds before quoting.
 1. ANY.RUN, Rhadamanthys malware overview (2026-09-14)
 2. Malpedia, Rhadamanthys family page (PCrisk delivery note)
 3. Acronis TRU, Vidar threat catalog entry (market context)
+
+## Last reviewed
+
+2026-11-28

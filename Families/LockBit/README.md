@@ -48,3 +48,7 @@ leak-site economic model survived intact.
 1. Malpedia, LockBit family page
 2. Ransomnews, LockBit two years after Operation Cronos (2026-05-11)
 3. DeepStrike, LockBit ransomware analysis (updated 2026-07-13)
+
+## Last reviewed
+
+2026-11-28

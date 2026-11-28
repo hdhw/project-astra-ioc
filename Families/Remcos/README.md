@@ -39,3 +39,7 @@ opens a backdoor giving the remote user full access to the machine.
 
 1. Malpedia, Remcos family page
 2. Malpedia, UAC-0050 actor profile
+
+## Last reviewed
+
+2026-11-28

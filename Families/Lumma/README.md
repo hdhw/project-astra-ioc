@@ -61,3 +61,7 @@ compromised websites.
 1. Malpedia, Lumma family page
 2. Shattered, Lumma Stealer Returns (2026-06-14)
 3. Tech Insider, Lumma Stealer Survives 2 Takedowns (2026-07-19)
+
+## Last reviewed
+
+2026-11-28

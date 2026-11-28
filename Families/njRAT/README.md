@@ -51,3 +51,7 @@ njRAT, Quasar, Adwind, Hworm).
 1. Malpedia, njRAT family page
 2. PBX Science, njRAT and DarkComet in 2026 (2026-07-29)
 3. derp.ca, njRAT profile and 7-day C2 tracker
+
+## Last reviewed
+
+2026-11-28

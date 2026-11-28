@@ -45,3 +45,7 @@ aggregator counts as directional and pull live data from the ThreatFox page.
 1. Malpedia, AsyncRAT family page
 2. abuse.ch ThreatFox, win.asyncrat listing
 3. isMalicious, AsyncRAT family aggregation (snapshot; date on page)
+
+## Last reviewed
+
+2026-11-28

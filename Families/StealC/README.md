@@ -44,3 +44,7 @@ model (Acronis).
 1. Microsoft Security Blog, StealC and Amadey breakdown (2026-06-24)
 2. Acronis TRU, StealC threat catalog entry
 3. Malpedia, Stealc family page
+
+## Last reviewed
+
+2026-11-28

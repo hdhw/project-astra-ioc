@@ -57,3 +57,7 @@ bulletproof) and a tunnel at `windowsupdateservice[.]localto[.]net`.
 2. MalwareBazaar, Xworm signature listing
 3. 2-Spyware, XWorm RAT overview (abuse.ch counts checked 2026-10-25)
 4. Breakglass Intelligence, XWorm as "Token GrabberV2" on Shinomiya hosting (2026-03-10)
+
+## Last reviewed
+
+2026-11-28

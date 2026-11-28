@@ -46,3 +46,7 @@ Quasar provided the remote execution used to deploy Funhouse ransomware.
 1. Malpedia, Quasar RAT family page
 2. MITRE ATT&CK, QuasarRAT (S0262)
 3. Brandefense Odin Research, What is Quasar RAT (2026-11-21)
+
+## Last reviewed
+
+2026-11-28

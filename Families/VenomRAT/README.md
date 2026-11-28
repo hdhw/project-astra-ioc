@@ -42,3 +42,7 @@ malspam, and through fake PoC exploits posted on GitHub.
 1. Proofpoint, Security brief: VenomRAT is defanged (2025-11-14)
 2. Hunt.io, VenomRAT family page
 3. Malpedia, Venom RAT family page
+
+## Last reviewed
+
+2026-11-28

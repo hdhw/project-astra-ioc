@@ -42,3 +42,7 @@ it.
 
 1. Socket, Blank Grabber Python package steals Discord and Telegram data (2024-01-09)
 2. ANY.RUN, Blank Grabber malware overview (2024-04-11)
+
+## Last reviewed
+
+2026-11-28

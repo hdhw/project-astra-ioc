@@ -36,3 +36,11 @@ XOR-unwrapped config strings from the analyzed build: C2 over plaintext HTTP, DN
 ## Disclaimer
 
 Intelligence is provided as-is for defensive use. Attribution notes state their evidence level; where a link is inferred rather than confirmed, the note says so. Do not visit or resolve the listed infrastructure from a normal workstation.
+
+## References
+
+First-party dossier: all findings are project astra's own static analysis. Cross-cluster evidence lives in this folder's own files (domains.md, hashes.md, sample-analysis.md); external tracker reads are dated in place.
+
+## Last reviewed
+
+2026-11-28

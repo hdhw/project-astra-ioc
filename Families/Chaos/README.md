@@ -42,3 +42,7 @@ possible without paying.
 1. Truesec, Cracking the Chaos Ransomware Family
 2. Malpedia, Chaos family page
 3. BotEraser, Chaos profile (2026-06-02, behavioral claims)
+
+## Last reviewed
+
+2026-11-28

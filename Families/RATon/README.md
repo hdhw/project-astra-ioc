@@ -53,3 +53,11 @@ string, geo-lookup APIs, MessagePack C2.
 
 Attribution: domain feed github.com/sillycs/current-raton-domain (live read
 2026-11-26 pointed at raton.fun); seller/support Telegram t.me/ratonaccesstool.
+
+## References
+
+First-party dossier: all findings are project astra's own static analysis. Cross-cluster evidence lives in this folder's own files (domains.md, hashes.md, sample-analysis.md); external tracker reads are dated in place.
+
+## Last reviewed
+
+2026-11-28

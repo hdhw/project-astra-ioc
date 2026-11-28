@@ -44,3 +44,7 @@ as Lumma and Rhadamanthys declined following law-enforcement action.
 1. Malpedia, Vidar family page
 2. Acronis TRU, Vidar threat catalog entry (updated 2026-09-23)
 3. abuse.ch ThreatFox, win.vidar listing
+
+## Last reviewed
+
+2026-11-28

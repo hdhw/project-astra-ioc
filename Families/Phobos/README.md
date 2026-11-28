@@ -44,3 +44,7 @@ submissions in Q1 2020. It still ran active analyses in 2026.
 
 1. Malpedia, Phobos family page (MalwareBytes delivery note)
 2. ANY.RUN, Phobos malware overview (2026-06-18)
+
+## Last reviewed
+
+2026-11-28

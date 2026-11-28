@@ -1,35 +1,140 @@
 # project-astra
 
-IOC repository for malware families tracked under project astra, an ongoing
-independent threat-intelligence project. Every artifact here is defensive:
-hashes, domains, configuration details and behavioral notes from static
-analysis. No malware, no binaries, no working source, and no buildable
-payloads are hosted in this repository.
+An independent, defensive malware threat-intelligence catalog. Every
+artifact here exists to help identify, track and defend against malware
+families: hashes, domains, configuration details, behavioral notes and
+cited vendor research. **No malware, no binaries, no working source, and no
+buildable payloads are hosted in this repository.**
 
-## Families
+## Mission and scope
 
-Everything lives under [`Families/`](Families/). The full index, with status
-per family, is in [`Families/README.md`](Families/README.md). In short:
+Project astra tracks commodity malware families, the builder-kit and
+malware-as-a-service tier of the threat landscape: RATs, stealers and
+grabbers, loaders, botnets, ransomware, and selected mobile, wiper and
+espionage families. The project's value is a maintained catalog of who is
+who, what each family does, and where live indicators come from, kept
+honest by citations and dated observations.
 
-- **RAT**: DarkSideRAT, RATon, XWorm, AsyncRAT, njRAT, Remcos
-- **Infostealer**: Lumma, RedLine, Vidar
-- **Ransomware**: LockBit, STOP/Djvu
+## Research methodology
 
-DarkSideRAT and RATon carry first-party astra analysis; the other nine are
-reference dossiers built from cited public sources.
+- **Static analysis only.** Samples are never executed; analysis is
+  performed in isolated tooling on inert copies.
+- **Citation discipline.** Every factual claim in a reference dossier cites
+  its source. Primary sources (vendor research, MITRE ATT&CK, Malpedia,
+  abuse.ch, CISA) are preferred over summaries. Where a fact could not be
+  verified this pass, the dossier says "not verified" instead of filling
+  the gap.
+- **Dated infrastructure.** Live reads of C2 infrastructure are dated in
+  the notes; tracker counts are labeled as snapshots.
+- **No fabricated indicators.** Only hashes, domains, IPs and URLs shown by
+  a cited source or produced by first-party static analysis appear here.
 
-## Method
+## Tracking classification
 
-- Static analysis only; samples are never executed.
-- Hashes are taken from first-party analysis or cited public trackers.
-- Live reads of infrastructure are dated in the notes.
+- **First-party:** DarkSideRAT and RATon. Dossiers built from samples
+  project astra analyzed directly. Reference material never overwrites
+  first-party analysis.
+- **Reference:** all other families. Compiled from cited public sources,
+  following the template in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Disclaimer
+## Family catalog
 
-Intelligence is provided as-is for defensive use. Attribution notes state
-their evidence level; where a link is inferred rather than confirmed, the
-note says so.
+The full index with links lives in [`Families/README.md`](Families/README.md);
+counts below are produced by `tools/validate.js`.
 
-## Families (reference wave 2, 2026-11-28)
+### First-party tracking
 
-RATs: QuasarRAT, VenomRAT, DcRat, DarkComet. Stealers/grabbers: BlankGrabber, StealC, Rhadamanthys. Ransomware: Chaos, Phobos.
+| Family | Type | Dossier |
+| --- | --- | --- |
+| DarkSideRAT | RAT, first-party | [Families/DarkSideRAT/](Families/DarkSideRAT/) |
+| RATon | RAT, first-party | [Families/RATon/](Families/RATon/) |
+
+### Reference: RATs
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Adwind | Java RAT family, seven-plus rebrands | [Families/Adwind/](Families/Adwind/) |
+| AsyncRAT | Open-source C# RAT | [Families/AsyncRAT/](Families/AsyncRAT/) |
+| DarkComet | Classic commodity RAT, dev abandoned | [Families/DarkComet/](Families/DarkComet/) |
+| DcRat | Commodity .NET RAT, builder kit | [Families/DcRat/](Families/DcRat/) |
+| NanoCore | Cheap modular .NET RAT | [Families/NanoCore/](Families/NanoCore/) |
+| njRAT | Classic commodity .NET RAT | [Families/njRAT/](Families/njRAT/) |
+| Orcus | Plugin-ecosystem RAT | [Families/Orcus/](Families/Orcus/) |
+| QuasarRAT | Open-source C# RAT, MITRE S0262 | [Families/QuasarRAT/](Families/QuasarRAT/) |
+| Remcos | Closed-source RAT sold as pro tool | [Families/Remcos/](Families/Remcos/) |
+| VenomRAT | Quasar-based commodity RAT | [Families/VenomRAT/](Families/VenomRAT/) |
+| XWorm | Modern commodity .NET RAT | [Families/XWorm/](Families/XWorm/) |
+
+### Reference: Stealers, grabbers and keyloggers
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| AgentTesla | .NET keylogger / stealer, MITRE S0331 | [Families/AgentTesla/](Families/AgentTesla/) |
+| BlankGrabber | Open-source Python stealer | [Families/BlankGrabber/](Families/BlankGrabber/) |
+| FormBook | Form-grabbing stealer, XLoader rebrand | [Families/FormBook/](Families/FormBook/) |
+| Lumma | MaaS stealer | [Families/Lumma/](Families/Lumma/) |
+| RedLine | MaaS stealer, taken down 2024 | [Families/RedLine/](Families/RedLine/) |
+| Rhadamanthys | C++ MaaS stealer | [Families/Rhadamanthys/](Families/Rhadamanthys/) |
+| StealC | C++ MaaS stealer, disrupted June 2026 | [Families/StealC/](Families/StealC/) |
+| Vidar | MaaS stealer | [Families/Vidar/](Families/Vidar/) |
+
+### Reference: Loaders and downloaders
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| SmokeLoader | Modular backdoor, legit-site C2 cover | [Families/SmokeLoader/](Families/SmokeLoader/) |
+
+### Reference: Botnets
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Emotet | Banking trojan turned IaaS botnet/loader | [Families/Emotet/](Families/Emotet/) |
+
+### Reference: Ransomware
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Chaos | Public builder, cracked by Truesec | [Families/Chaos/](Families/Chaos/) |
+| Dharma | RDP-delivered CrySIS line | [Families/Dharma/](Families/Dharma/) |
+| LockBit | Major RaaS operation | [Families/LockBit/](Families/LockBit/) |
+| Phobos | RDP-delivered Dharma-lineage ransomware | [Families/Phobos/](Families/Phobos/) |
+| STOP-Djvu | Wide-reach consumer ransomware | [Families/STOP-Djvu/](Families/STOP-Djvu/) |
+
+### Reference: Mobile
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| SpyNote | Android RAT, Accessibility abuse | [Families/SpyNote/](Families/SpyNote/) |
+
+## IOC documentation policy
+
+Indicators are published only when a cited public source or first-party
+static analysis establishes them; nothing is invented or reconstructed.
+Each dossier names the live feed of record for the family (usually the
+abuse.ch MalwareBazaar/ThreatFox tag) rather than duplicating rotating
+lists. Historical infrastructure is published only with its date.
+
+## Source verification standards
+
+Aliases, capability claims, and events are attributed to their sources in
+each dossier's References section. Vendor assessments are labeled as
+vendor claims. Variants and rebrands are documented as aliases of one
+family unless the evidence supports a distinct codebase, and that evidence
+is stated.
+
+## Defensive-use statement and disclaimer
+
+This repository is for defensive security work: identification, static
+analysis, detection engineering and incident response reference. It must
+not be used to build, deploy or operate malware. Intelligence is provided
+as-is, without warranty; verify indicators against live feeds before
+acting on them.
+
+## Contributions
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the dossier template, citation
+rules and the validation step. Security notes: [SECURITY.md](SECURITY.md).
+
+## Last updated
+
+2026-11-28

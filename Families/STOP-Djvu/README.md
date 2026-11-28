@@ -50,3 +50,7 @@ otherwise untrustworthy sources, usually bundled with adware.
 1. Malpedia, STOP family page
 2. BotEraser, STOP malware profile (2026-06-02)
 3. Brandefense, Stop/Djvu research summary
+
+## Last reviewed
+
+2026-11-28

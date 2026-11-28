@@ -41,3 +41,7 @@ the abuse.ch pages for the family.
 1. Malpedia, DcRat family page
 2. isMalicious, DcRat family aggregation (snapshot; date on page)
 3. abuse.ch MalwareBazaar, dcrat-tagged samples
+
+## Last reviewed
+
+2026-11-28

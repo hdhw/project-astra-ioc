@@ -47,3 +47,7 @@ conspirator, Hambardzum Minasyan, was extradited to the US.
 1. Malpedia, RedLine Stealer family page
 2. ESET / WeLiveSecurity, Life on a crooked RedLine (2024-11-08)
 3. FortiGuard Labs, Redline Stealer profile (2026 status)
+
+## Last reviewed
+
+2026-11-28
