@@ -78,6 +78,12 @@ index links and counts.
 | LockBit | Major RaaS operation | [LockBit/](LockBit/) |
 | Phobos | RDP-delivered Dharma-lineage ransomware | [Phobos/](Phobos/) |
 | STOP-Djvu | Wide-reach consumer ransomware | [STOP-Djvu/](STOP-Djvu/) |
+| REvil | Windows + ESXi ransomware, config-documented | [REvil/](REvil/) |
+| Ryuk | Big-game ransomware of Wizard Spider | [Ryuk/](Ryuk/) |
+| WannaCry | 2017 EternalBlue ransomware worm | [WannaCry/](WannaCry/) |
+| ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [ALPHV/](ALPHV/) |
+| Akira | Active RaaS since 2023, VPN entry point | [Akira/](Akira/) |
+| Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Conti/](Conti/) |
 
 ### Reference: Mobile
 

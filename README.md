@@ -103,6 +103,12 @@ counts below are produced by `tools/validate.js`.
 | LockBit | Major RaaS operation | [Families/LockBit/](Families/LockBit/) |
 | Phobos | RDP-delivered Dharma-lineage ransomware | [Families/Phobos/](Families/Phobos/) |
 | STOP-Djvu | Wide-reach consumer ransomware | [Families/STOP-Djvu/](Families/STOP-Djvu/) |
+| REvil | Windows + ESXi ransomware, config-documented | [Families/REvil/](Families/REvil/) |
+| Ryuk | Big-game ransomware of Wizard Spider | [Families/Ryuk/](Families/Ryuk/) |
+| WannaCry | 2017 EternalBlue ransomware worm | [Families/WannaCry/](Families/WannaCry/) |
+| ALPHV | Rust RaaS, Windows/Linux/ESXi/NAS | [Families/ALPHV/](Families/ALPHV/) |
+| Akira | Active RaaS since 2023, VPN entry point | [Families/Akira/](Families/Akira/) |
+| Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Families/Conti/](Families/Conti/) |
 
 ### Reference: Mobile
 
