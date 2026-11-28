@@ -83,6 +83,7 @@ counts below are produced by `tools/validate.js`.
 | FormBook | Form-grabbing stealer, XLoader rebrand | [Families/FormBook/](Families/FormBook/) |
 | Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Families/Kpot/README.md) |
 | Lumma | MaaS stealer | [Families/Lumma/](Families/Lumma/) |
+| Lumma | C-language MaaS stealer disrupted in May 2025; TeslaBrowser user agent | [Lumma](Families/Lumma/README.md) |
 | Mars | Oski successor stealing browser data, crypto wallets and 2FA plugins | [Mars](Families/Mars/README.md) |
 | MetaStealer | RedLine-derived MaaS stealer with a Go-built macOS line aimed at businesses | [MetaStealer](Families/MetaStealer/README.md) |
 | Pony | Assembly-written 2011 password stealer decrypting credentials from 110+ applications | [Pony](Families/Pony/README.md) |
@@ -93,6 +94,7 @@ counts below are produced by `tools/validate.js`.
 | SnakeKeylogger | .NET keylogger and infostealer delivered by commodity loaders and crypters | [SnakeKeylogger](Families/SnakeKeylogger/README.md) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [Families/StealC/](Families/StealC/) |
 | Vidar | MaaS stealer | [Families/Vidar/](Families/Vidar/) |
+| Vidar | Arkei-forked MaaS stealer that can also drop ransomware | [Vidar](Families/Vidar/README.md) |
 
 ### Reference: Loaders and downloaders
 
@@ -127,10 +129,14 @@ counts below are produced by `tools/validate.js`.
 | Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Families/Conti/](Families/Conti/) |
 | DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](Families/DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line | [Families/Dharma/](Families/Dharma/) |
+| GandCrab | Loud 2018-2019 RaaS whose developers rebranded as REvil | [GandCrab](Families/GandCrab/README.md) |
 | Hive | RaaS operation seized by the FBI in January 2023 after 1,300+ victims | [Hive](Families/Hive/README.md) |
 | LockBit | Major RaaS operation | [Families/LockBit/](Families/LockBit/) |
 | Maze | 2019-2020 double-extortion pioneer, retired November 2020 | [Maze](Families/Maze/README.md) |
+| MedusaLocker | RDP-first RaaS family, affiliates keep 55-60 percent of ransoms | [MedusaLocker](Families/MedusaLocker/README.md) |
+| Petya | NotPetya outbreak June 2017: ransomware in name, wiper in effect | [Petya](Families/Petya/README.md) |
 | Phobos | RDP-delivered Dharma-lineage ransomware | [Families/Phobos/](Families/Phobos/) |
+| Phobos | Ransomware delivered via hacked RDP; 8Base uses a customized build | [Phobos](Families/Phobos/README.md) |
 | REvil | Windows + ESXi ransomware, config-documented | [Families/REvil/](Families/REvil/) |
 | Ryuk | Big-game ransomware of Wizard Spider | [Families/Ryuk/](Families/Ryuk/) |
 | STOP-Djvu | Wide-reach consumer ransomware | [Families/STOP-Djvu/](Families/STOP-Djvu/) |

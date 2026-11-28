@@ -2,50 +2,52 @@
 
 # Phobos
 
-Defensive reference for the Phobos family from **project astra**. Compiled
-2026-11-28 from cited public sources. Static analysis only; no binaries are
-hosted here.
+> Ransomware distributed through hacked RDP servers, later customized
+> by the 8Base group. (Malpedia)
 
-## At a glance
+## Overview
 
-| | |
-| --- | --- |
-| Type | Ransomware, RDP-brute-force delivery |
-| Malpedia | [win.phobos](https://malpedia.caad.fkie.fraunhofer.de/details/win.phobos) |
-| First seen | 2017, descended from Dharma (CrySIS) |
-| Status | Still active |
+- **Aliases:** Phobos (Malpedia: win.phobos); related customized builds
+  used by the 8Base group
+- **Category:** Ransomware
+- **Platform:** Windows
+- **Tracking classification:** Reference dossier
 
-## What it is
+## Technical profile
 
-A long-running ransomware family descended from Dharma, known as CrySIS,
-that appeared in 2017. Its main vector is hacked RDP connections, weak or
-open Remote Desktop servers, a cheap underground commodity. After
-execution it deletes shadow copies and drops ransom notes asking the victim
-to contact attacker-controlled emails; operators negotiate ransom amounts
-case by case.
+Malwarebytes describes Phobos as one of the ransomware families
+distributed via hacked Remote Desktop (RDP) connections; hacked RDP
+servers are a cheap commodity on the underground market and an
+attractive, cost-efficient dissemination vector for threat groups
+(Malpedia).
 
-## Track record
+## Capabilities and behavior
 
-Per ANY.RUN's overview, Phobos accounted for 8.9% of submitted ransomware
-attacks in 2019 and was one of the most common strains with 9.70% of
-submissions in Q1 2020. It still ran active analyses in 2026.
+The 8Base group, active at scale in summer 2023 with an opportunistic
+pattern across varied industries, uses customized Phobos delivered
+with [SmokeLoader](../SmokeLoader/), pairing encryption with
+"name-and-shame" techniques (Malpedia's 8Base entry).
 
-## Related
+## MITRE ATT&CK
 
-- The 8Base group used a customized Phobos with SmokeLoader (Malpedia).
+No ATT&CK mapping verified from the sources reviewed this pass.
 
-## Astra triage notes
+## Indicators of Compromise
 
-- Verify extensions per variant: Dharma-lineage builders cycle through
-  extension sets (`.phobos`, `.phobos_<id>`, and similar), so hash-only
-  matching misses rebuilt samples.
-- RDP compromise is the delivery story: the IOC that matters most is the
-  attacker's access infrastructure, not just the binary.
+No hash values verified from the sources reviewed this pass. Feed of
+record: abuse.ch MalwareBazaar and ThreatFox for the win.phobos tag.
+
+## Detection and analysis
+
+RDP hardening is the whole defense story for this tier: exposed RDP
+plus a Phobos sample is the expected incident shape. See
+[MedusaLocker](../MedusaLocker/) for the other RDP-first family and
+root README's Ransomware section.
 
 ## References
 
-1. Malpedia, Phobos family page (MalwareBytes delivery note)
-2. ANY.RUN, Phobos malware overview (2026-06-18)
+1. Malpedia, Phobos family page (Malwarebytes summary)
+2. Malpedia, 8Base family page
 
 ## Last reviewed
 

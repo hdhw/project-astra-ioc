@@ -58,6 +58,7 @@ index links and counts.
 | FormBook | Form-grabbing stealer, XLoader rebrand | [FormBook/](FormBook/) |
 | Kpot | MaaS infostealer known as KPOT Stealer; rotating infrastructure | [Kpot](Kpot/README.md) |
 | Lumma | MaaS stealer, taken down and back | [Lumma/](Lumma/) |
+| Lumma | C-language MaaS stealer disrupted in May 2025; TeslaBrowser user agent | [Lumma](Lumma/README.md) |
 | Mars | Oski successor stealing browser data, crypto wallets and 2FA plugins | [Mars](Mars/README.md) |
 | MetaStealer | RedLine-derived MaaS stealer with a Go-built macOS line aimed at businesses | [MetaStealer](MetaStealer/README.md) |
 | Pony | Assembly-written 2011 password stealer decrypting credentials from 110+ applications | [Pony](Pony/README.md) |
@@ -68,6 +69,7 @@ index links and counts.
 | SnakeKeylogger | .NET keylogger and infostealer delivered by commodity loaders and crypters | [SnakeKeylogger](SnakeKeylogger/README.md) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [StealC/](StealC/) |
 | Vidar | MaaS stealer, resurgence under Vidar 2.0 | [Vidar/](Vidar/) |
+| Vidar | Arkei-forked MaaS stealer that can also drop ransomware | [Vidar](Vidar/README.md) |
 
 ### Reference: Loaders
 
@@ -102,10 +104,14 @@ index links and counts.
 | Conti | Wizard Spider RaaS, dissolved after 2022 leak | [Conti/](Conti/) |
 | DarkSide | RaaS crew behind the 2021 Colonial Pipeline attack | [DarkSide](DarkSide/README.md) |
 | Dharma | RDP-delivered CrySIS line, Phobos ancestor | [Dharma/](Dharma/) |
+| GandCrab | Loud 2018-2019 RaaS whose developers rebranded as REvil | [GandCrab](GandCrab/README.md) |
 | Hive | RaaS operation seized by the FBI in January 2023 after 1,300+ victims | [Hive](Hive/README.md) |
 | LockBit | Major RaaS operation | [LockBit/](LockBit/) |
 | Maze | 2019-2020 double-extortion pioneer, retired November 2020 | [Maze](Maze/README.md) |
+| MedusaLocker | RDP-first RaaS family, affiliates keep 55-60 percent of ransoms | [MedusaLocker](MedusaLocker/README.md) |
+| Petya | NotPetya outbreak June 2017: ransomware in name, wiper in effect | [Petya](Petya/README.md) |
 | Phobos | RDP-delivered Dharma-lineage ransomware | [Phobos/](Phobos/) |
+| Phobos | Ransomware delivered via hacked RDP; 8Base uses a customized build | [Phobos](Phobos/README.md) |
 | REvil | Windows + ESXi ransomware, config-documented | [REvil/](REvil/) |
 | Ryuk | Big-game ransomware of Wizard Spider | [Ryuk/](Ryuk/) |
 | STOP-Djvu | Wide-reach consumer ransomware | [STOP-Djvu/](STOP-Djvu/) |

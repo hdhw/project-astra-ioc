@@ -2,67 +2,63 @@
 
 # Lumma
 
-Defensive reference for the Lumma Stealer family from **project astra**.
-Compiled 2026-11-28 from cited public sources. Static analysis only; no
-binaries are hosted here.
+> C-language MaaS stealer sold on Russian-language forums since 2022,
+> disrupted by Microsoft and law enforcement in May 2025.
+> (Malpedia, Microsoft)
 
-## At a glance
+## Overview
 
-| | |
-| --- | --- |
-| Type | C-language infostealer, malware-as-a-service |
-| Also known as | LummaC2 |
-| Developer | "Shamel" (alias "Lumma") per Malpedia attribution |
-| Malpedia | [win.lumma](https://malpedia.caad.fkie.fraunhofer.de/details/win.lumma) |
-| Status | Active again at scale in 2026 after the May 2025 takedown |
+- **Aliases:** Lumma Stealer, LummaC2 (Malpedia: win.lumma)
+- **Category:** Infostealer, MaaS
+- **Platform:** Windows
+- **First known appearance:** Available through a MaaS model on
+  Russian-speaking forums since at least August 2022
+- **Attribution:** Believed developed by threat actor "Shamel" (alias
+  "Lumma"); Microsoft tracks the developer and C2 maintainer as
+  Storm-2477
+- **Tracking classification:** Reference dossier
 
-## What it is
+## Technical profile
 
-An infostealer sold by subscription on Russian-speaking forums since at least
-August 2022. It targets cryptocurrency wallets and 2FA browser extensions
-first, then harvests browser passwords, autofill, cards and files. Stolen
-session cookies and tokens matter most: reusing a valid session inherits the
-authentication, which is how stealer logs defeat MFA.
+An information stealer written in C (Malpedia; Microsoft describes the
+core malware as a combination of C++ and ASM), designed as a MaaS
+offering where buyers use a panel to build the binary and manage C2
+communications and stolen information (Microsoft). It targets
+cryptocurrency wallets and 2FA browser extensions first, then steals
+sensitive information from the machine, exfiltrating via HTTP POST
+requests using the user agent "TeslaBrowser/5.5". A non-resident loader
+can deliver additional payloads via EXE, DLL and PowerShell.
 
-## The takedown and the comeback
+## Capabilities and behavior
 
-May 2025: Microsoft's Digital Crimes Unit, with the DOJ, Europol EC3 and
-Japan's JC3, seized roughly 2,300 domains and the central C2 under a court
-order (N.D. Ga.). Microsoft counted 394,000 infected Windows devices between
-2025-03-16 and 2025-05-16.
+Microsoft observed persistent growth and operational sophistication
+over the year before its May 21, 2025 post, with multiple financially
+motivated actors using it across industries; Microsoft, with industry
+partners and international law enforcement, facilitated the disruption
+of Lumma infrastructure.
 
-The comeback is documented, not speculative: Red Canary saw distribution
-resume strongly by July 2025; ESET recorded detections falling 86% across the
-second half of 2025 before collapsing near zero by October, and Bitdefender
-confirmed in February 2026 that infrastructure was rebuilt and distribution
-resumed, concentrated in India with secondary activity in the US and Europe.
-HPE Aruba noted in January 2026 that Microsoft was tracking at least six
-distinct versions built since the disruption.
+## MITRE ATT&CK
 
-Reported pricing (third-party reports, October 2026; not verified): about
-$250/month standard, $500 to $1,000/month premium, around $20,000 for source
-access.
+No ATT&CK mapping verified from the sources reviewed this pass.
 
-## Delivery
+## Indicators of Compromise
 
-ClickFix is the signature: fake CAPTCHA or "human verification" pages telling
-the victim to press Win+R, paste a pre-copied command and hit Enter, which
-runs a PowerShell downloader. Also cracked software, malicious ads and
-compromised websites.
+No hash values verified from the sources reviewed this pass. Feed of
+record: abuse.ch MalwareBazaar and ThreatFox for the win.lumma tag;
+the "TeslaBrowser/5.5" user agent is a standing hunt key.
 
-## Astra triage notes
+## Detection and analysis
 
-- Takedowns hit infrastructure, not the service: code, affiliate base and
-  demand survived. Expect domain churn as the IOC to track, not a single C2.
-- When intake samples arrive, recover the panel URL and build ID from config;
-  compare against post-takedown versions before attributing to "original"
-  infrastructure.
+Post-disruption expect fragmented rebuilds of the MaaS panel; treat
+"Lumma" samples as a product family rather than one actor. See
+[StealC-era peers](../Atomic/) and [Mars](../Mars/) for the stealer
+tier it competes in.
 
 ## References
 
-1. Malpedia, Lumma family page
-2. Shattered, Lumma Stealer Returns (2026-06-14)
-3. Tech Insider, Lumma Stealer Survives 2 Takedowns (2026-07-19)
+1. Malpedia, Lumma Stealer family page
+2. Microsoft Security Blog, "Lumma Stealer: Breaking down the delivery
+   techniques and capabilities of a prolific infostealer" (2025-05-21)
 
 ## Last reviewed
 
