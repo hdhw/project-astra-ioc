@@ -87,12 +87,18 @@ counts below are produced by `tools/validate.js`.
 | Family | Type | Dossier |
 | --- | --- | --- |
 | SmokeLoader | Modular backdoor, legit-site C2 cover | [Families/SmokeLoader/](Families/SmokeLoader/) |
+| GuLoader | VB6/shellcode downloader, CloudEyE | [Families/GuLoader/](Families/GuLoader/) |
+| BumbleBee | ISO-delivered loader, Conti/TrickBot-linked | [Families/BumbleBee/](Families/BumbleBee/) |
 
 ### Reference: Botnets
 
 | Family | Type | Dossier |
 | --- | --- | --- |
 | Emotet | Banking trojan turned IaaS botnet/loader | [Families/Emotet/](Families/Emotet/) |
+| Necurs | Rootkit-backed spam platform from 2012 | [Families/Necurs/](Families/Necurs/) |
+| Andromeda | Gamarue, MaaS distribution platform | [Families/Andromeda/](Families/Andromeda/) |
+| Gafgyt | Linux/IoT DDoS botnet, Bashlite | [Families/Gafgyt/](Families/Gafgyt/) |
+| Mirai | Foundational IoT botnet, 2016 | [Families/Mirai/](Families/Mirai/) |
 
 ### Reference: Ransomware
 
@@ -115,6 +121,29 @@ counts below are produced by `tools/validate.js`.
 | Family | Type | Dossier |
 | --- | --- | --- |
 | SpyNote | Android RAT, Accessibility abuse | [Families/SpyNote/](Families/SpyNote/) |
+
+### Reference: Banking malware
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Zeus | Landmark banking trojan, 2011 source leak | [Families/Zeus/](Families/Zeus/) |
+| TrickBot | Dyre-derived modular banking trojan | [Families/TrickBot/](Families/TrickBot/) |
+| QakBot | Banking trojan turned ransomware loader, MITRE S0650 | [Families/QakBot/](Families/QakBot/) |
+| IcedID | Banking trojan turned loader | [Families/IcedID/](Families/IcedID/) |
+
+### Reference: Wipers
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| HermeticWiper | Ukraine 2022 driver-abuse wiper | [Families/HermeticWiper/](Families/HermeticWiper/) |
+| WhisperGate | Ukraine 2022 3-stage MBR wiper | [Families/WhisperGate/](Families/WhisperGate/) |
+
+### Reference: Espionage and APT
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Gh0stRAT | Leaked-source RAT with espionage history | [Families/Gh0stRAT/](Families/Gh0stRAT/) |
+| PlugX | Shared espionage backdoor toolkit | [Families/PlugX/](Families/PlugX/) |
 
 ## IOC documentation policy
 
@@ -148,24 +177,5 @@ rules and the validation step. Security notes: [SECURITY.md](SECURITY.md).
 ## Last updated
 
 2026-11-28 (batches 2-3: banking, wipers, espionage, 6 more stealers/RATs)
-### Reference: Banking malware
 
-| Family | Type | Dossier |
-| --- | --- | --- |
-| Zeus | Landmark banking trojan, 2011 source leak | [Families/Zeus/](Families/Zeus/) |
-| TrickBot | Dyre-derived modular banking trojan | [Families/TrickBot/](Families/TrickBot/) |
-| QakBot | Banking trojan turned ransomware loader, MITRE S0650 | [Families/QakBot/](Families/QakBot/) |
-| IcedID | Banking trojan turned loader | [Families/IcedID/](Families/IcedID/) |
-### Reference: Wipers
-
-| Family | Type | Dossier |
-| --- | --- | --- |
-| HermeticWiper | Ukraine 2022 driver-abuse wiper | [Families/HermeticWiper/](Families/HermeticWiper/) |
-| WhisperGate | Ukraine 2022 3-stage MBR wiper | [Families/WhisperGate/](Families/WhisperGate/) |
-### Reference: Espionage and APT
-
-| Family | Type | Dossier |
-| --- | --- | --- |
-| Gh0stRAT | Leaked-source RAT with espionage history | [Families/Gh0stRAT/](Families/Gh0stRAT/) |
-| PlugX | Shared espionage backdoor toolkit | [Families/PlugX/](Families/PlugX/) |
 

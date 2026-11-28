@@ -27,9 +27,7 @@ Distribution platform for other malware: documented downstream use
 includes CodeFork leveraging Andromeda to distribute a miner module to
 existing botnets, and early-2013-era groups (the future Carbanak/Anunak
 operators) subscribing to MaaS offerings such as Andromeda and Pony.
-Malpedia lists Operation C-Major among associated actor activity. See
-[Pony](../Pony/) if present in this catalog for the parallel credential
-dump tier.
+Malpedia lists Operation C-Major among associated actor activity.
 
 ## MITRE ATT&CK
 
