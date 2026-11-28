@@ -40,6 +40,8 @@ index links and counts.
 | VenomRAT | Quasar-based commodity RAT | [VenomRAT/](VenomRAT/) |
 | XWorm | Modern commodity .NET RAT | [XWorm/](XWorm/) |
 
+| WarzoneRAT | AutoIT-wrapped RAT/stealer, Ave Maria | [WarzoneRAT/](WarzoneRAT/) |
+
 ### Reference: Stealers, grabbers and keyloggers
 
 | Family | Type | Dossier |
@@ -52,6 +54,10 @@ index links and counts.
 | Rhadamanthys | C++ MaaS stealer, layered loader | [Rhadamanthys/](Rhadamanthys/) |
 | StealC | C++ MaaS stealer, disrupted June 2026 | [StealC/](StealC/) |
 | Vidar | MaaS stealer, resurgence under Vidar 2.0 | [Vidar/](Vidar/) |
+
+| Raccoon | MaaS stealer, v1/v2 generations | [Raccoon/](Raccoon/) |
+| RisePro | PrivateLoader-delivered stealer | [RisePro/](RisePro/) |
+| AZORult | Credential/card stealer with loader role | [AZORult/](AZORult/) |
 
 ### Reference: Loaders
 
@@ -94,4 +100,10 @@ index links and counts.
 | --- | --- | --- |
 | HermeticWiper | Ukraine 2022 driver-abuse wiper | [HermeticWiper/](HermeticWiper/) |
 | WhisperGate | Ukraine 2022 3-stage MBR wiper | [WhisperGate/](WhisperGate/) |
+### Reference: Espionage and APT
+
+| Family | Type | Dossier |
+| --- | --- | --- |
+| Gh0stRAT | Leaked-source RAT with espionage history | [Gh0stRAT/](Gh0stRAT/) |
+| PlugX | Shared espionage backdoor toolkit | [PlugX/](PlugX/) |
 
