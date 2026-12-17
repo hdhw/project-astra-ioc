@@ -115,3 +115,34 @@ Statuses reflect live DNS resolution at compile time (2026-11-22/23). Cloudflare
 - **Medium**: prior feed or sandbox leads that still need exact record revalidation (frozi[.]cc, zetolacs-cloud[.]top, dhszo[.]darkside[.]cy redirect relationship).
 - **Low**: sandbox-only leads without independent family attribution (vcc-library[.]uk-era PowerShell lead; retained as the Triage-lead hash in `hashes.md`).
 - URLhaus itself cautions that a listed host may be compromised rather than purpose-built for malware.
+
+## Wave-2 intel: the LuckywareReverse set (added 2026-12-17)
+
+The Luckyware alias research (see `luckyware.md`) ships a YARA string block covering additional C2 and delivery infrastructure. Ten domains and one IP are new to this registry. Evidence level for all of them: **community intel, not independently corroborated** - a row is here because the ruleset names it, not because a feed record or sandbox report has been pulled for it. DNS state was checked live at add time.
+
+| Domain | Status | Role | DNS at add time (2026-12-17) | Evidence |
+| --- | --- | --- | --- | --- |
+| `nuzzyservices[.]com` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `balista[.]lol` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `phobos[.]top` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `phobosransom[.]com` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `luckyware[.]co` | live · single A record | Alias-registered domain | 103.224.182.215 | LuckywareReverse YARA set |
+| `luckyware[.]cc` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `i-like[.]boats` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `luckystrike[.]pw` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `krispykreme[.]top` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+| `vcc-redistrbutable[.]help` | dead · NXDOMAIN | C2 / delivery (YARA set) | NXDOMAIN | LuckywareReverse YARA set |
+
+Notes:
+
+- `vcc-redistrbutable[.]help` (misspelled "redistrbutable") fits the operator's `vcc-` naming family alongside `vcc-data[.]bond` and `vcc-library[.]uk`.
+- `phobos[.]top` and `phobosransom[.]com` share naming with the separate Phobos ransomware family; recorded as a naming hazard, not a Phobos link.
+- `luckyware[.]co` resolves to a single A record (103.224.182.215), not the family's usual Cloudflare pair; hosting has not been characterized.
+- The nine already-tracked strings in the set (`devruntime[.]cy`, `zetolacs-cloud[.]top`, `frozi[.]cc`, `exo-api[.]tf`, `darkside[.]cy`, `dhszo[.]darkside[.]cy`, `pee-files[.]nl`, `vcc-library[.]uk`, `i-slept-with-ur[.]mom`) stay in the main table above.
+- `risesmp[.]net` is also in the YARA set but **stays a disputed exclusion** here (XMRig false-positive); see the exclusions section.
+- `luckyware[.]co` and `luckyware[.]cc` are added to the block watchlist as alias-registered domains; corroboration pending.
+
+IPs named by the set:
+
+- `188.114.96.11` - a Cloudflare anycast edge (188.114.96.0/24). Shared edge infrastructure, never host attribution; the project's PC watcher deliberately does not watch shared Cloudflare edges because of false positives, so this IP is recorded but not connection-watched.
+- `91.92.243.218` - already tracked as the apex's historical IP; the YARA set independently names it.

@@ -2,11 +2,11 @@
 
 # DarkSideRAT
 
-Defensive IOC intelligence for the DarkSideRAT family and the `darkside[.]cy` infrastructure cluster, from **project astra**. Static analysis only; samples are never executed and no binaries are hosted here.
+Defensive IOC intelligence for the DarkSideRAT family (**also known as Luckyware**) and the `darkside[.]cy` infrastructure cluster, from **project astra**. Community research (LuckywareReverse, 2026-12-17) names the family Luckyware and reports delivery inside source files; see `luckyware.md`. Static analysis only; samples are never executed and no binaries are hosted here.
 
 ## At a glance
 
-- **17 domains** tracked (see `domains.md`), 1 disputed exclusion; 12 resolving, 5 dead at DNS at compile time (2026-11-22/23).
+- **17 domains** in the working registry (see `domains.md`), 1 disputed exclusion; 12 resolving, 5 dead at DNS at compile time (2026-11-22/23), **plus a 10-domain wave-2 set** from the LuckywareReverse YARA rules (added 2026-12-17, uncorroborated, 1 resolving at add time).
 - **32 hashes** in the database (see `hashes.md`): 25 MalwareBazaar family samples, 3 URLhaus payload records, 1 low-confidence triage lead, the analysis sample, 1 disputed exclusion.
 - **URLhaus**: 26 DarkSideRAT-labelled payloads across 15 hosts; observation window **2025-09-08 → 2026-11-05**.
 - **MalwareBazaar**: 25 samples under the DarkSideRAT signature; abuse.ch publishes 0 domains / 0 IPs / 0 URLs in the family's IOC sets; ThreatFox had 0 IOCs under `win.darkside_rat` / `win.darksiderat` as of 2026-11-22.
@@ -17,6 +17,7 @@ Defensive IOC intelligence for the DarkSideRAT family and the `darkside[.]cy` in
 - `domains.md` - the full domain registry with status, DNS, evidence and per-domain notes.
 - `hashes.md` - the full hash database with dates, tags, reporters and cross-cluster links.
 - `sample-analysis.md` - static analysis of a family build: XOR-recovered config, Triage sandbox verdicts, and the sandbox C2 gap.
+- `luckyware.md` - the Luckyware alias, the source-file delivery model, and the LuckywareReverse detection toolkit and YARA indicator set.
 - `domains.txt` / `sha256-samples.txt` - plain-line IOC feeds (25 family sample hashes).
 
 ## The C2 story
@@ -45,4 +46,4 @@ First-party dossier: all findings are project astra's own static analysis. Cross
 
 ## Last reviewed
 
-2026-11-28
+2026-12-17

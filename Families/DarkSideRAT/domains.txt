@@ -2,3 +2,14 @@
 darkside.cy
 api.darkside.cy
 dhszo.darkside.cy
+# wave-2 community intel: LuckywareReverse YARA set (2026-12-17) - uncorroborated
+nuzzyservices.com
+balista.lol
+phobos.top
+phobosransom.com
+luckyware.co
+luckyware.cc
+i-like.boats
+luckystrike.pw
+krispykreme.top
+vcc-redistrbutable.help
